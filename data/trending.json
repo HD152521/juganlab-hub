@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T23:24:40.783Z",
+  "updatedAt": "2026-11-28T22:08:04.777Z",
   "topics": [
     "agent-skills",
     "claude-skills",
@@ -9,97 +9,122 @@
     "prompt-engineering"
   ],
   "weekly": {
-    "date": "2026-11-24",
-    "from": "2026-11-17",
+    "date": "2026-11-29",
+    "from": "2026-11-21",
     "items": [
       {
         "name": "EL4CTEO/fast-anything",
         "url": "https://github.com/EL4CTEO/fast-anything",
-        "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile Python, Node or Ruby apps, port the hot functions with your coding agent, prove they behave the same.",
-        "stars": 3433,
+        "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#",
+        "stars": 4685,
         "language": "Rust",
         "created": "2026-11-21"
       },
       {
-        "name": "INK-Q/agy-fast",
-        "url": "https://github.com/INK-Q/agy-fast",
-        "description": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
-        "stars": 883,
+        "name": "nexu-io/opengame",
+        "url": "https://github.com/nexu-io/opengame",
+        "description": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish",
+        "stars": 2930,
         "language": "TypeScript",
-        "created": "2026-11-19"
+        "created": "2026-11-25"
       },
       {
-        "name": "danielwh2/sprite-stacking",
-        "url": "https://github.com/danielwh2/sprite-stacking",
-        "description": "Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Pi.",
-        "stars": 730,
-        "language": "HTML",
-        "created": "2026-11-20"
-      },
-      {
-        "name": "w01fb0ss/PiBot",
-        "url": "https://github.com/w01fb0ss/PiBot",
-        "description": "Open-source, local-first AI agent team for your desktop: multi-agent group chats, computer use, browser, MCP, routines and approvals. macOS, Windows, Linux + Android. Built on pi.",
-        "stars": 540,
+        "name": "qianyiai/KuroCat",
+        "url": "https://github.com/qianyiai/KuroCat",
+        "description": "KuroCat — Free open-source 3D/2D desktop typing cat & AI companion (Bongo Cat alternative · MCP · Win/Mac/Linux/Android) 开源3D桌面打字小黑猫",
+        "stars": 1931,
         "language": "TypeScript",
         "created": "2026-11-21"
       },
       {
-        "name": "JimLiu/open-artifact",
-        "url": "https://github.com/JimLiu/open-artifact",
-        "description": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
-        "stars": 464,
-        "language": "TypeScript",
-        "created": "2026-11-17"
+        "name": "DeadInternetStudios/100x-engineer-skill",
+        "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+        "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+        "stars": 1726,
+        "language": "JavaScript",
+        "created": "2026-11-23"
+      },
+      {
+        "name": "gary23w/f-ck_data_brokers",
+        "url": "https://github.com/gary23w/f-ck_data_brokers",
+        "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+        "stars": 1295,
+        "language": "Python",
+        "created": "2026-11-26"
       }
     ]
   },
   "daily": {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "items": [
       {
-        "name": "gary23w/f-ck_data_brokers",
-        "url": "https://github.com/gary23w/f-ck_data_brokers",
-        "description": "fck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-        "stars": 631,
-        "language": "Python",
-        "created": "2026-11-26"
+        "name": "lawrencec8996/claude-code-desktop-suite",
+        "url": "https://github.com/lawrencec8996/claude-code-desktop-suite",
+        "description": "Claude Code — Claude Code Pro Trial Reset & Machine ID",
+        "stars": 195,
+        "language": "Go",
+        "created": "2026-11-28"
       },
       {
-        "name": "sergiobanhos/generate-icons",
-        "url": "https://github.com/sergiobanhos/generate-icons",
-        "description": "Agent skill that draws an original icon library matching your design system (React, Vue, Svelte, React Native, SVG).",
-        "stars": 173,
-        "language": "Python",
-        "created": "2026-11-26"
+        "name": "CodeGeek04/agent-desktop-fleet",
+        "url": "https://github.com/CodeGeek04/agent-desktop-fleet",
+        "description": "Run many lightweight sandboxed Linux desktops for AI agents on your own computer: microVMs, MCP tools and a live console",
+        "stars": 130,
+        "language": "Go",
+        "created": "2026-11-27"
       },
       {
-        "name": "f/family-migration-story",
-        "url": "https://github.com/f/family-migration-story",
-        "description": "Soy ağacından kaynaklı aile tarihi raporu ve Türkçe seslendirmeli göç haritası videosu üreten Claude Code skill'i",
-        "stars": 121,
-        "language": "Python",
-        "created": "2026-11-26"
-      },
-      {
-        "name": "Emirborovac/phone-connector-for-claude",
-        "url": "https://github.com/Emirborovac/phone-connector-for-claude",
-        "description": "Give your Claude a phone: one-command Android emulator setup and a Claude Code skill to operate any app, with you in control.",
+        "name": "lumtekvn/lumreels",
+        "url": "https://github.com/lumtekvn/lumreels",
+        "description": "Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents.",
         "stars": 94,
         "language": "Python",
         "created": "2026-11-27"
       },
       {
-        "name": "emmaaraujo/claude-code-pro-patcher-installer",
-        "url": "https://github.com/emmaaraujo/claude-code-pro-patcher-installer",
-        "description": "Claude Code (2026) Windows x64 Trainer, Mod Loader, PE32+ in-memory IAT/EAT signatur & Automated installation directory Utility",
-        "stars": 92,
-        "language": "Go",
+        "name": "Emirborovac/phone-connector-for-claude",
+        "url": "https://github.com/Emirborovac/phone-connector-for-claude",
+        "description": "Give your Claude a phone: one-command Android emulator setup and a Claude Code skill to operate any app, with you in control.",
+        "stars": 93,
+        "language": "Python",
+        "created": "2026-11-27"
+      },
+      {
+        "name": "Haruhi764/OmniSolidWorks-Skill",
+        "url": "https://github.com/Haruhi764/OmniSolidWorks-Skill",
+        "description": "Evidence-driven native SolidWorks automation for parametric parts, assemblies, exploded views and engineering drawings.",
+        "stars": 87,
+        "language": "Python",
         "created": "2026-11-27"
       }
     ]
   },
   "history": [
+    {
+      "date": "2026-11-29",
+      "items": [
+        {
+          "name": "lawrencec8996/claude-code-desktop-suite",
+          "stars": 195
+        },
+        {
+          "name": "CodeGeek04/agent-desktop-fleet",
+          "stars": 130
+        },
+        {
+          "name": "lumtekvn/lumreels",
+          "stars": 94
+        },
+        {
+          "name": "Emirborovac/phone-connector-for-claude",
+          "stars": 93
+        },
+        {
+          "name": "Haruhi764/OmniSolidWorks-Skill",
+          "stars": 87
+        }
+      ]
+    },
     {
       "date": "2026-11-28",
       "items": [
