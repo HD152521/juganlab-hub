@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T22:08:04.777Z",
+  "updatedAt": "2026-11-29T22:08:44.011Z",
   "topics": [
     "agent-skills",
     "claude-skills",
@@ -55,51 +55,76 @@
     ]
   },
   "daily": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "items": [
       {
-        "name": "lawrencec8996/claude-code-desktop-suite",
-        "url": "https://github.com/lawrencec8996/claude-code-desktop-suite",
-        "description": "Claude Code — Claude Code Pro Trial Reset & Machine ID",
-        "stars": 195,
-        "language": "Go",
+        "name": "shifulegend/claude-ready",
+        "url": "https://github.com/shifulegend/claude-ready",
+        "description": "One-command /claude-ready skill that audits any repo and scaffolds lean CLAUDE.md, scoped rules, permissions, and hooks.",
+        "stars": 88,
+        "language": "Shell",
         "created": "2026-11-28"
       },
       {
-        "name": "CodeGeek04/agent-desktop-fleet",
-        "url": "https://github.com/CodeGeek04/agent-desktop-fleet",
-        "description": "Run many lightweight sandboxed Linux desktops for AI agents on your own computer: microVMs, MCP tools and a live console",
-        "stars": 130,
-        "language": "Go",
-        "created": "2026-11-27"
+        "name": "SashaMIT/24-7-ai-orchestrator",
+        "url": "https://github.com/SashaMIT/24-7-ai-orchestrator",
+        "description": "Blueprint for a hybrid AI lab: one Claude Code session orchestrates frontier AIs and local models 24/7. Setup, specs, pipeline, lessons, templates.",
+        "stars": 71,
+        "language": "Shell",
+        "created": "2026-11-28"
       },
       {
-        "name": "lumtekvn/lumreels",
-        "url": "https://github.com/lumtekvn/lumreels",
-        "description": "Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents.",
-        "stars": 94,
-        "language": "Python",
-        "created": "2026-11-27"
+        "name": "itsthecsguy/ratchet",
+        "url": "https://github.com/itsthecsguy/ratchet",
+        "description": "Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.",
+        "stars": 62,
+        "language": "Rust",
+        "created": "2026-11-28"
       },
       {
-        "name": "Emirborovac/phone-connector-for-claude",
-        "url": "https://github.com/Emirborovac/phone-connector-for-claude",
-        "description": "Give your Claude a phone: one-command Android emulator setup and a Claude Code skill to operate any app, with you in control.",
-        "stars": 93,
-        "language": "Python",
-        "created": "2026-11-27"
+        "name": "fierceauditorgrasp/claude-account-switcher",
+        "url": "https://github.com/fierceauditorgrasp/claude-account-switcher",
+        "description": "Claude account switcher for Windows and macOS: separate profiles for Claude Desktop, the Claude Code CLI and the VS Code extension, switching accounts without logging out. Portable, signed, no install",
+        "stars": 38,
+        "language": "PowerShell",
+        "created": "2026-11-29"
       },
       {
-        "name": "Haruhi764/OmniSolidWorks-Skill",
-        "url": "https://github.com/Haruhi764/OmniSolidWorks-Skill",
-        "description": "Evidence-driven native SolidWorks automation for parametric parts, assemblies, exploded views and engineering drawings.",
-        "stars": 87,
-        "language": "Python",
-        "created": "2026-11-27"
+        "name": "matheusmongarde/pagecraft",
+        "url": "https://github.com/matheusmongarde/pagecraft",
+        "description": "Editor visual de landing page dentro do Claude Code e do Codex: edite tudo com o mouse sem gastar token; a IA só entra quando você pede.",
+        "stars": 34,
+        "language": "TypeScript",
+        "created": "2026-11-28"
       }
     ]
   },
   "history": [
+    {
+      "date": "2026-11-30",
+      "items": [
+        {
+          "name": "shifulegend/claude-ready",
+          "stars": 88
+        },
+        {
+          "name": "SashaMIT/24-7-ai-orchestrator",
+          "stars": 71
+        },
+        {
+          "name": "itsthecsguy/ratchet",
+          "stars": 62
+        },
+        {
+          "name": "fierceauditorgrasp/claude-account-switcher",
+          "stars": 38
+        },
+        {
+          "name": "matheusmongarde/pagecraft",
+          "stars": 34
+        }
+      ]
+    },
     {
       "date": "2026-11-29",
       "items": [
