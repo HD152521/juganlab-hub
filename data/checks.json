@@ -1,7 +1,20 @@
 {
+  "certnote": {
+    "url": "https://cert.juganlab.com/",
+    "key": "https://cert.juganlab.com/",
+    "date": "2026-11-30",
+    "result": "pass",
+    "items": [
+      "작품 주소 형식 확인(https, 단축·IP·직접 다운로드 아님)",
+      "작품 주소 접속 확인(HTTP 200)",
+      "Google Safe Browsing 검사는 건너뜀(키 없음)",
+      "VirusTotal 검사는 건너뜀(키 없음)"
+    ]
+  },
   "payment-tracker": {
     "url": "",
-    "date": "2026-11-25",
+    "key": "|https://github.com/HD152521/record-payment",
+    "date": "2026-11-30",
     "result": "warn",
     "items": [
       "소스 보기 (GitHub) 형식 확인(https, 단축·IP·직접 다운로드 아님)",
