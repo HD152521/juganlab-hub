@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T05:45:21.875Z",
+  "updatedAt": "2026-12-02T13:04:55.918Z",
   "topics": [
     "agent-skills",
     "claude-skills",
@@ -55,51 +55,76 @@
     ]
   },
   "daily": {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "items": [
       {
-        "name": "xuliang2024/wechat-notify-agent",
-        "url": "https://github.com/xuliang2024/wechat-notify-agent",
-        "description": "免费开源的企业微信消息推送网关（Server酱 / PushPlus 自托管替代）：一条 HTTP 请求让 Claude Code / Codex / Cursor、Python 训练脚本、CI/CD 与监控告警直达个人微信；支持幂等重试、密钥加密与 Docker 一键部署。Self-hosted WeCom/WeChat push notification gateway.",
-        "stars": 55,
-        "language": "HTML",
-        "created": "2026-11-30"
+        "name": "criptogus/juridico-open",
+        "url": "https://github.com/criptogus/juridico-open",
+        "description": "Legislação brasileira versionada e skills abertas para agentes e bots jurídicos com fontes verificáveis",
+        "stars": 66,
+        "language": "Python",
+        "created": "2026-12-01"
       },
       {
-        "name": "bekov001/dsh-android",
-        "url": "https://github.com/bekov001/dsh-android",
-        "description": "Native Android messenger client for DeepSeek Harness (DSH): pin sessions as named chats, no WebView, 2.8 MB APK, Kotlin + Compose",
-        "stars": 36,
-        "language": "Kotlin",
-        "created": "2026-11-30"
-      },
-      {
-        "name": "mastof/ShortsStudio",
-        "url": "https://github.com/mastof/ShortsStudio",
-        "description": "Grátis e de código aberto: do tema ao Short pronto no seu computador. Roteiro, narração, cenas animadas por IA, legenda palavra por palavra e editor de vídeo, sem conta e sem cobrança. Com o Claquinho",
-        "stars": 28,
+        "name": "matheusmongarde/zapflow",
+        "url": "https://github.com/matheusmongarde/zapflow",
+        "description": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS.",
+        "stars": 62,
         "language": "JavaScript",
-        "created": "2026-11-30"
+        "created": "2026-12-02"
       },
       {
-        "name": "SyedAliAsghar-512/touchbar-claude",
-        "url": "https://github.com/SyedAliAsghar-512/touchbar-claude",
-        "description": "Claude Code on your MacBook Touch Bar: live status, every slash command one tap away, plan usage and stats. Works in Terminal and the Claude app.",
-        "stars": 17,
-        "language": "Swift",
-        "created": "2026-11-30"
+        "name": "OrrrGE/cos-topconf-skill",
+        "url": "https://github.com/OrrrGE/cos-topconf-skill",
+        "description": "A meta-skill that distills any research domain's top-venue papers or study materials into an anti-defensive, mechanically verified Agent Skill (Antigravity / Claude Code / Codex / opencode).",
+        "stars": 56,
+        "language": "Python",
+        "created": "2026-12-01"
       },
       {
-        "name": "liu-x-x-lab/rcodex",
-        "url": "https://github.com/liu-x-x-lab/rcodex",
-        "description": "Self-hosted AI coding console — continue the same AI coding task across phone, desktop, and browser.",
-        "stars": 17,
+        "name": "WoYun520/codefilm-studio",
+        "url": "https://github.com/WoYun520/codefilm-studio",
+        "description": "1 Unified AI Agent Skill + 32 Pure-Code WebGL2 & Canvas 1080p60 Commercial Film Style Packs (Zero AI Video Credits)",
+        "stars": 49,
+        "language": "HTML",
+        "created": "2026-12-01"
+      },
+      {
+        "name": "yaojingang/boss-ai",
+        "url": "https://github.com/yaojingang/boss-ai",
+        "description": "BOSS AI｜团队 AI 工作台账与 OKR 目标管理。汇总 Codex、Claude Code 用量、任务与产出，支持日报、价值评估、Git / Skill / Agent 接入和企业独立部署。",
+        "stars": 47,
         "language": "TypeScript",
-        "created": "2026-11-30"
+        "created": "2026-12-01"
       }
     ]
   },
   "history": [
+    {
+      "date": "2026-12-02",
+      "items": [
+        {
+          "name": "criptogus/juridico-open",
+          "stars": 66
+        },
+        {
+          "name": "matheusmongarde/zapflow",
+          "stars": 62
+        },
+        {
+          "name": "OrrrGE/cos-topconf-skill",
+          "stars": 56
+        },
+        {
+          "name": "WoYun520/codefilm-studio",
+          "stars": 49
+        },
+        {
+          "name": "yaojingang/boss-ai",
+          "stars": 47
+        }
+      ]
+    },
     {
       "date": "2026-12-01",
       "items": [
