@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T22:28:48.189Z",
+  "updatedAt": "2026-12-05T22:16:38.866Z",
   "topics": [
     "agent-skills",
     "claude-skills",
@@ -9,59 +9,67 @@
     "prompt-engineering"
   ],
   "weekly": {
-    "date": "2026-11-29",
-    "from": "2026-11-21",
+    "date": "2026-12-06",
+    "from": "2026-11-28",
     "items": [
       {
-        "name": "EL4CTEO/fast-anything",
-        "url": "https://github.com/EL4CTEO/fast-anything",
-        "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#",
-        "stars": 4685,
+        "name": "wrong-nebula/forma",
+        "url": "https://github.com/wrong-nebula/forma",
+        "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+        "stars": 9603,
         "language": "Rust",
-        "created": "2026-11-21"
+        "created": "2026-12-02"
       },
       {
-        "name": "nexu-io/opengame",
-        "url": "https://github.com/nexu-io/opengame",
-        "description": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish",
-        "stars": 2930,
-        "language": "TypeScript",
-        "created": "2026-11-25"
+        "name": "okimesem1983/blender-ai-mcp-addon",
+        "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+        "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripti",
+        "stars": 879,
+        "language": "",
+        "created": "2026-12-04"
       },
       {
-        "name": "qianyiai/KuroCat",
-        "url": "https://github.com/qianyiai/KuroCat",
-        "description": "KuroCat — Free open-source 3D/2D desktop typing cat & AI companion (Bongo Cat alternative · MCP · Win/Mac/Linux/Android) 开源3D桌面打字小黑猫",
-        "stars": 1931,
-        "language": "TypeScript",
-        "created": "2026-11-21"
-      },
-      {
-        "name": "DeadInternetStudios/100x-engineer-skill",
-        "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-        "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
-        "stars": 1726,
+        "name": "mocasus/unprompted",
+        "url": "https://github.com/mocasus/unprompted",
+        "description": "Art-directed web design engine & anti-slop filter for AI coding agents: 7 WCAG-checked archetypes, Tailwind v4 & shadcn exporters, 67-check evidence gate + auto-fixer, and a 6-tool MCP server.",
+        "stars": 678,
         "language": "JavaScript",
-        "created": "2026-11-23"
+        "created": "2026-11-29"
       },
       {
-        "name": "gary23w/f-ck_data_brokers",
-        "url": "https://github.com/gary23w/f-ck_data_brokers",
-        "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-        "stars": 1295,
+        "name": "JamesDimachkie/make-the-film",
+        "url": "https://github.com/JamesDimachkie/make-the-film",
+        "description": "Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief",
+        "stars": 574,
+        "language": "",
+        "created": "2026-11-29"
+      },
+      {
+        "name": "xuliang2024/wechat-notify-agent",
+        "url": "https://github.com/xuliang2024/wechat-notify-agent",
+        "description": "企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification & push gateway",
+        "stars": 505,
         "language": "Python",
-        "created": "2026-11-26"
+        "created": "2026-11-30"
       }
     ]
   },
   "daily": {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "items": [
+      {
+        "name": "okimesem1983/blender-ai-mcp-addon",
+        "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+        "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripti",
+        "stars": 879,
+        "language": "",
+        "created": "2026-12-04"
+      },
       {
         "name": "AvalancheTurkey/Claude-BugHunter-Lite",
         "url": "https://github.com/AvalancheTurkey/Claude-BugHunter-Lite",
         "description": "Community fork of Claude-BugHunter — the Claude Code skill bundle for bug hunting and red-team work, trimmed to a fast 25-skill core with offline pattern packs.",
-        "stars": 210,
+        "stars": 209,
         "language": "",
         "created": "2026-12-04"
       },
@@ -69,7 +77,7 @@
         "name": "CityChampionBoutique/orca-community",
         "url": "https://github.com/CityChampionBoutique/orca-community",
         "description": "Community fork of Orca — run a fleet of coding agents (Claude Code, Codex, Grok, Agy) on your own subscriptions, across desktop, mobile and remote runtimes.",
-        "stars": 210,
+        "stars": 209,
         "language": "",
         "created": "2026-12-04"
       },
@@ -82,24 +90,41 @@
         "created": "2026-12-04"
       },
       {
-        "name": "okimesem1983/blender-ai-mcp-addon",
-        "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
-        "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripti",
-        "stars": 208,
-        "language": "",
-        "created": "2026-12-04"
-      },
-      {
-        "name": "EL4CTEO/rust-blender-mcp",
-        "url": "https://github.com/EL4CTEO/rust-blender-mcp",
-        "description": "Blender MCP, in Rust. 20x faster tool calls.",
-        "stars": 85,
-        "language": "Rust",
-        "created": "2026-12-03"
+        "name": "nazribenla/jastxmarket",
+        "url": "https://github.com/nazribenla/jastxmarket",
+        "description": "JASTX Market - AI-native quantitative trading system by NOKI Research Group. Project Home: https://jastx.com | Trading Portal: https://www.jastxmarket.com/ |Born from the Core DNA of TradingView. Pion",
+        "stars": 194,
+        "language": "TypeScript",
+        "created": "2026-12-05"
       }
     ]
   },
   "history": [
+    {
+      "date": "2026-12-06",
+      "items": [
+        {
+          "name": "okimesem1983/blender-ai-mcp-addon",
+          "stars": 879
+        },
+        {
+          "name": "AvalancheTurkey/Claude-BugHunter-Lite",
+          "stars": 209
+        },
+        {
+          "name": "CityChampionBoutique/orca-community",
+          "stars": 209
+        },
+        {
+          "name": "Beingmogutter/t3code-extended",
+          "stars": 208
+        },
+        {
+          "name": "nazribenla/jastxmarket",
+          "stars": 194
+        }
+      ]
+    },
     {
       "date": "2026-12-05",
       "items": [

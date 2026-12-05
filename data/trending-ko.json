@@ -1,13 +1,4 @@
 {
-  "EL4CTEO/fast-anything": {
-    "summary": "Python·Node·Ruby 앱에서 느린 5%만 골라 Rust로 옮기고, 옮기기 전후 동작이 같은지 코딩 에이전트와 함께 검증하게 돕는 도구입니다.",
-    "tags": [
-      "#속도개선",
-      "#Rust",
-      "#프로파일링",
-      "#코딩에이전트"
-    ]
-  },
   "MaryCache/tsuzuri": {
     "summary": "일본어 글을 한 문장씩 집필 의도와 문장 기능을 붙여 쓰고 검토하게 하는 AI 코딩 에이전트용 스킬과 열람 앱입니다.",
     "tags": [
