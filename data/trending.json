@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T22:16:38.866Z",
+  "updatedAt": "2026-12-06T22:21:49.341Z",
   "topics": [
     "agent-skills",
     "claude-skills",
@@ -55,51 +55,76 @@
     ]
   },
   "daily": {
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "items": [
       {
-        "name": "okimesem1983/blender-ai-mcp-addon",
-        "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
-        "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripti",
-        "stars": 879,
-        "language": "",
-        "created": "2026-12-04"
-      },
-      {
-        "name": "AvalancheTurkey/Claude-BugHunter-Lite",
-        "url": "https://github.com/AvalancheTurkey/Claude-BugHunter-Lite",
-        "description": "Community fork of Claude-BugHunter — the Claude Code skill bundle for bug hunting and red-team work, trimmed to a fast 25-skill core with offline pattern packs.",
-        "stars": 209,
-        "language": "",
-        "created": "2026-12-04"
-      },
-      {
-        "name": "CityChampionBoutique/orca-community",
-        "url": "https://github.com/CityChampionBoutique/orca-community",
-        "description": "Community fork of Orca — run a fleet of coding agents (Claude Code, Codex, Grok, Agy) on your own subscriptions, across desktop, mobile and remote runtimes.",
-        "stars": 209,
-        "language": "",
-        "created": "2026-12-04"
-      },
-      {
-        "name": "Beingmogutter/t3code-extended",
-        "url": "https://github.com/Beingmogutter/t3code-extended",
-        "description": "Extended community fork of t3code — control Claude Code, Codex and other coding agents from any computer or phone, with extra profiles, themes and automation.",
-        "stars": 208,
-        "language": "",
-        "created": "2026-12-04"
+        "name": "HKUDS/Game-Anything",
+        "url": "https://github.com/HKUDS/Game-Anything",
+        "description": "Game-Anything: Play Games. Learn Anything",
+        "stars": 569,
+        "language": "JavaScript",
+        "created": "2026-12-06"
       },
       {
         "name": "nazribenla/jastxmarket",
         "url": "https://github.com/nazribenla/jastxmarket",
         "description": "JASTX Market - AI-native quantitative trading system by NOKI Research Group. Project Home: https://jastx.com | Trading Portal: https://www.jastxmarket.com/ |Born from the Core DNA of TradingView. Pion",
-        "stars": 194,
+        "stars": 219,
+        "language": "TypeScript",
+        "created": "2026-12-05"
+      },
+      {
+        "name": "agnogad/ohmyrust",
+        "url": "https://github.com/agnogad/ohmyrust",
+        "description": "AI coding agent skill & zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting.",
+        "stars": 166,
+        "language": "JavaScript",
+        "created": "2026-12-05"
+      },
+      {
+        "name": "DrCintas/quantum-safe",
+        "url": "https://github.com/DrCintas/quantum-safe",
+        "description": "Agent skill that migrates any codebase to post-quantum cryptography (hybrid ML-KEM, ML-DSA, SLH-DSA) without breaking it. Finds weak crypto, fixes it, verifies with tests and TLS checks.",
+        "stars": 154,
+        "language": "Python",
+        "created": "2026-12-05"
+      },
+      {
+        "name": "sakuraoxo-clio/weiyu-vibevideo-skills",
+        "url": "https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills",
+        "description": "喂鱼的 AI 剪辑 Skills，单月涨粉6w：人后大字 + 圆窗关系图（Claude Code / Codex），个人免费，禁止商用 CC BY-NC-SA 4.0",
+        "stars": 136,
         "language": "TypeScript",
         "created": "2026-12-05"
       }
     ]
   },
   "history": [
+    {
+      "date": "2026-12-07",
+      "items": [
+        {
+          "name": "HKUDS/Game-Anything",
+          "stars": 569
+        },
+        {
+          "name": "nazribenla/jastxmarket",
+          "stars": 219
+        },
+        {
+          "name": "agnogad/ohmyrust",
+          "stars": 166
+        },
+        {
+          "name": "DrCintas/quantum-safe",
+          "stars": 154
+        },
+        {
+          "name": "sakuraoxo-clio/weiyu-vibevideo-skills",
+          "stars": 136
+        }
+      ]
+    },
     {
       "date": "2026-12-06",
       "items": [
