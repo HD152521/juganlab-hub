@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T01:17:20.187Z",
+  "updatedAt": "2026-12-10T05:41:19.703Z",
   "topics": [
     "agent-skills",
     "claude-skills",
@@ -55,51 +55,76 @@
     ]
   },
   "daily": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "items": [
       {
-        "name": "erkamyaman/sleepytoken",
-        "url": "https://github.com/erkamyaman/sleepytoken",
-        "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-        "stars": 216,
-        "language": "Rust",
-        "created": "2026-12-08"
-      },
-      {
-        "name": "browser-use/ui-harness",
-        "url": "https://github.com/browser-use/ui-harness",
-        "description": "Give your agent your browser and your whole Mac: Chrome and native apps over MCP. The successor to browser-harness, in Go.",
-        "stars": 42,
-        "language": "Go",
-        "created": "2026-12-08"
-      },
-      {
-        "name": "LF3551/awesome-agent-identity",
-        "url": "https://github.com/LF3551/awesome-agent-identity",
-        "description": "Curated map of AI agent and non-human identity: standards, a live IETF draft tracker, cloud workload identity, open-source tools and platforms. Checked weekly.",
-        "stars": 35,
-        "language": "CSS",
-        "created": "2026-12-08"
-      },
-      {
-        "name": "loootai/looot",
-        "url": "https://github.com/loootai/looot",
-        "description": "The #1 router for tools. 4,500+ APIs. Start with $2 free.",
-        "stars": 20,
+        "name": "Misakago/langcore-live2d-studio",
+        "url": "https://github.com/Misakago/langcore-live2d-studio",
+        "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+        "stars": 709,
         "language": "TypeScript",
-        "created": "2026-12-08"
+        "created": "2026-12-09"
       },
       {
-        "name": "OsamaQwa/lames-agentos",
-        "url": "https://github.com/OsamaQwa/lames-agentos",
-        "description": "An open-source AI workforce OS to build, manage, and customize AI agent teams for research, lead generation, task automation, and business growth.",
-        "stars": 11,
-        "language": "Python",
-        "created": "2026-12-08"
+        "name": "QuarkLocksmithDetect/AI-Engineering-Lab",
+        "url": "https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab",
+        "description": "AI Engineering Lab collects tutorials and example projects for learning about LLMs, RAG, and real-world AI agents.",
+        "stars": 119,
+        "language": "",
+        "created": "2026-12-09"
+      },
+      {
+        "name": "MayorBurst81/TanStack-AI-Toolkit",
+        "url": "https://github.com/MayorBurst81/TanStack-AI-Toolkit",
+        "description": "TanStack AI helps TypeScript developers build streaming chat, typed tools, agents, and multimodal experiences across AI providers.",
+        "stars": 116,
+        "language": "",
+        "created": "2026-12-09"
+      },
+      {
+        "name": "NavyAccountant/AI-SDK-TypeScript-Toolkit",
+        "url": "https://github.com/NavyAccountant/AI-SDK-TypeScript-Toolkit",
+        "description": "AI SDK is a provider-agnostic TypeScript toolkit for building AI-powered applications and agents.",
+        "stars": 116,
+        "language": "",
+        "created": "2026-12-09"
+      },
+      {
+        "name": "PatrolNinjaVelocity/AI-SDK-App-Toolkit",
+        "url": "https://github.com/PatrolNinjaVelocity/AI-SDK-App-Toolkit",
+        "description": "AI SDK helps TypeScript developers build provider-agnostic AI applications, generative interfaces, and agents.",
+        "stars": 116,
+        "language": "",
+        "created": "2026-12-09"
       }
     ]
   },
   "history": [
+    {
+      "date": "2026-12-10",
+      "items": [
+        {
+          "name": "Misakago/langcore-live2d-studio",
+          "stars": 709
+        },
+        {
+          "name": "QuarkLocksmithDetect/AI-Engineering-Lab",
+          "stars": 119
+        },
+        {
+          "name": "MayorBurst81/TanStack-AI-Toolkit",
+          "stars": 116
+        },
+        {
+          "name": "NavyAccountant/AI-SDK-TypeScript-Toolkit",
+          "stars": 116
+        },
+        {
+          "name": "PatrolNinjaVelocity/AI-SDK-App-Toolkit",
+          "stars": 116
+        }
+      ]
+    },
     {
       "date": "2026-12-09",
       "items": [
@@ -422,31 +447,6 @@
         {
           "name": "kofimehta06/capture-one-23",
           "stars": 160
-        }
-      ]
-    },
-    {
-      "date": "2026-11-24",
-      "items": [
-        {
-          "name": "MaryCache/tsuzuri",
-          "stars": 120
-        },
-        {
-          "name": "AyushRajSinghParihar/weaponized-curiosity",
-          "stars": 114
-        },
-        {
-          "name": "EL4CTEO/shrink-anything",
-          "stars": 88
-        },
-        {
-          "name": "TegevoXi39/ccu-tool",
-          "stars": 57
-        },
-        {
-          "name": "bisnishub/fleetnotch",
-          "stars": 29
         }
       ]
     }
