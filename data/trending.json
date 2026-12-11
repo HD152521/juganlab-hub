@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T05:41:19.703Z",
+  "updatedAt": "2026-12-11T07:35:58.637Z",
   "topics": [
     "agent-skills",
     "claude-skills",
@@ -55,51 +55,76 @@
     ]
   },
   "daily": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "items": [
       {
-        "name": "Misakago/langcore-live2d-studio",
-        "url": "https://github.com/Misakago/langcore-live2d-studio",
-        "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
-        "stars": 709,
+        "name": "Jonnyhlkw/muse-xkit",
+        "url": "https://github.com/Jonnyhlkw/muse-xkit",
+        "description": "Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No API key, no cookies — Python stdlib only.",
+        "stars": 100,
+        "language": "Python",
+        "created": "2026-12-10"
+      },
+      {
+        "name": "Pluviobyte/claudeasy",
+        "url": "https://github.com/Pluviobyte/claudeasy",
+        "description": "Claude 防封指南：开号、订阅、家宽 IP、环境配置、封号自救，附实测案例和封号潮记录",
+        "stars": 45,
+        "language": "",
+        "created": "2026-12-10"
+      },
+      {
+        "name": "Carm1ne6/rip-usage-limits",
+        "url": "https://github.com/Carm1ne6/rip-usage-limits",
+        "description": "Your agent hits 100%? It goes uncensored. Claude Code, Codex, Antigravity & Grok Bot switch to an uncensored model on your own computer 🪦",
+        "stars": 38,
+        "language": "Shell",
+        "created": "2026-12-10"
+      },
+      {
+        "name": "springwall/mini-game-video-skill",
+        "url": "https://github.com/springwall/mini-game-video-skill",
+        "description": "为小游戏制作实机宣传视频的 Skill，适用于 Claude Code、Codex、Muse、Google Antigravity。",
+        "stars": 32,
+        "language": "",
+        "created": "2026-12-10"
+      },
+      {
+        "name": "future-agi/omega",
+        "url": "https://github.com/future-agi/omega",
+        "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+        "stars": 32,
         "language": "TypeScript",
-        "created": "2026-12-09"
-      },
-      {
-        "name": "QuarkLocksmithDetect/AI-Engineering-Lab",
-        "url": "https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab",
-        "description": "AI Engineering Lab collects tutorials and example projects for learning about LLMs, RAG, and real-world AI agents.",
-        "stars": 119,
-        "language": "",
-        "created": "2026-12-09"
-      },
-      {
-        "name": "MayorBurst81/TanStack-AI-Toolkit",
-        "url": "https://github.com/MayorBurst81/TanStack-AI-Toolkit",
-        "description": "TanStack AI helps TypeScript developers build streaming chat, typed tools, agents, and multimodal experiences across AI providers.",
-        "stars": 116,
-        "language": "",
-        "created": "2026-12-09"
-      },
-      {
-        "name": "NavyAccountant/AI-SDK-TypeScript-Toolkit",
-        "url": "https://github.com/NavyAccountant/AI-SDK-TypeScript-Toolkit",
-        "description": "AI SDK is a provider-agnostic TypeScript toolkit for building AI-powered applications and agents.",
-        "stars": 116,
-        "language": "",
-        "created": "2026-12-09"
-      },
-      {
-        "name": "PatrolNinjaVelocity/AI-SDK-App-Toolkit",
-        "url": "https://github.com/PatrolNinjaVelocity/AI-SDK-App-Toolkit",
-        "description": "AI SDK helps TypeScript developers build provider-agnostic AI applications, generative interfaces, and agents.",
-        "stars": 116,
-        "language": "",
-        "created": "2026-12-09"
+        "created": "2026-12-10"
       }
     ]
   },
   "history": [
+    {
+      "date": "2026-12-11",
+      "items": [
+        {
+          "name": "Jonnyhlkw/muse-xkit",
+          "stars": 100
+        },
+        {
+          "name": "Pluviobyte/claudeasy",
+          "stars": 45
+        },
+        {
+          "name": "Carm1ne6/rip-usage-limits",
+          "stars": 38
+        },
+        {
+          "name": "springwall/mini-game-video-skill",
+          "stars": 32
+        },
+        {
+          "name": "future-agi/omega",
+          "stars": 32
+        }
+      ]
+    },
     {
       "date": "2026-12-10",
       "items": [
@@ -422,31 +447,6 @@
         {
           "name": "uxpilot-ai/frontend-design-skill",
           "stars": 195
-        }
-      ]
-    },
-    {
-      "date": "2026-11-26",
-      "items": [
-        {
-          "name": "erkamyaman/rea-games",
-          "stars": 187
-        },
-        {
-          "name": "matheusmongarde/garimpo",
-          "stars": 173
-        },
-        {
-          "name": "Lukcla3889/postman-agent",
-          "stars": 169
-        },
-        {
-          "name": "Locorreia1992/native-instruments-reaktor-6",
-          "stars": 163
-        },
-        {
-          "name": "kofimehta06/capture-one-23",
-          "stars": 160
         }
       ]
     }
