@@ -129,5 +129,305 @@
     "name_en": "Payment Tracker",
     "summary_en": "A Chrome extension that automatically records where each payment method is registered and how much goes out every month. It also gathers server and API costs (AWS, OpenAI and more) into one screen each morning. A Chrome Web Store listing is in preparation.",
     "category": "finance"
+  },
+  {
+    "id": "menu-roulette",
+    "name": "오늘 뭐 먹지",
+    "type": "web",
+    "status": "building",
+    "statusLabel": "배포 준비",
+    "since": "2026-12-11",
+    "category": "life",
+    "tags": [
+      "메뉴 추천",
+      "점심 메뉴",
+      "룰렛",
+      "결정 장애"
+    ],
+    "summary": "식사 시간·인원·예산·원하는 느낌만 고르면 118가지 메뉴 중에서 지금 상황에 맞는 한 끼를 슬롯머신 룰렛으로 뽑아 주는 웹 서비스입니다.",
+    "features": [
+      {
+        "title": "상황 필터",
+        "desc": "아침·점심·저녁·야식, 혼밥·2인·여럿, 예산, 국물·매운·면 같은 느낌, 빼고 싶은 종류를 고릅니다. 처음 열면 지금 시간대가 자동으로 골라져 있습니다."
+      },
+      {
+        "title": "슬롯머신 룰렛",
+        "desc": "천천히 멈추는 릴 애니메이션과 진동으로 결과를 보여 주고, 움직임 줄이기 설정이면 바로 결과를 띄웁니다."
+      },
+      {
+        "title": "결과 카드",
+        "desc": "다시 뽑기, '이건 별로'로 빼고 다시, 찜하기, 근처 맛집 검색, 결과 공유를 한 화면에서 합니다."
+      },
+      {
+        "title": "최근 먹은 메뉴 빼기",
+        "desc": "고른 메뉴를 최근 10개까지 기록해 두고, 최근 3일 동안 먹은 메뉴는 빼고 뽑을 수 있습니다."
+      },
+      {
+        "title": "찜한 메뉴",
+        "desc": "찜한 메뉴는 룰렛에서 조금 더 자주 나오고, 찜한 것 중에서만 뽑을 수도 있습니다."
+      },
+      {
+        "title": "조건 풀기 제안",
+        "desc": "조건에 맞는 메뉴가 없으면 이유를 보여 주고 한 번에 조건을 풀어 주는 버튼을 띄웁니다."
+      },
+      {
+        "title": "가입 없이 내 기기에만 저장",
+        "desc": "서버·외부 API 없이 브라우저에만 저장하고, 한 번 연 뒤에는 오프라인에서도 열립니다."
+      }
+    ],
+    "howto": [
+      "식사 시간과 인원, 예산을 고릅니다.",
+      "먹고 싶은 느낌과 빼고 싶은 종류를 눌러 둡니다.",
+      "룰렛을 돌리고 마음에 들면 '이걸로 먹을래요'를 누릅니다.",
+      "별로면 '이건 별로'로 빼고 다시 뽑거나 찜해 둡니다."
+    ],
+    "name_en": "What to Eat",
+    "summary_en": "Pick the meal time, party size, budget and mood, and a slot-machine roulette chooses one dish out of 118 that fits the moment. Everything stays in your browser."
+  },
+  {
+    "id": "nbbang",
+    "name": "N빵 정산기",
+    "type": "web",
+    "status": "building",
+    "statusLabel": "배포 준비",
+    "since": "2026-12-11",
+    "category": "finance",
+    "tags": [
+      "정산",
+      "더치페이",
+      "모임",
+      "송금"
+    ],
+    "summary": "모임에서 누가 얼마를 냈는지만 입력하면 송금 횟수가 가장 적은 정산 방법을 계산해 주는 웹 서비스입니다. 가입 없이 브라우저에서만 동작합니다.",
+    "features": [
+      {
+        "title": "빠른 인원 입력",
+        "desc": "이름을 쉼표로 한 번에 여러 명 넣고, 칩을 눌러 이름을 바꾸거나 빼고 되돌릴 수 있습니다."
+      },
+      {
+        "title": "지출 입력",
+        "desc": "항목 추천, 쉼표가 붙는 금액 입력과 +1천·+1만 버튼, 낸 사람과 참여한 사람(술 안 마신 사람 빼기 등)을 고릅니다."
+      },
+      {
+        "title": "나누는 방식 두 가지",
+        "desc": "똑같이 나누거나 사람별 금액을 직접 적고, 합계가 맞는지 바로 확인합니다."
+      },
+      {
+        "title": "1원도 안 사라지는 계산",
+        "desc": "원 단위 정수로 계산하고, 나누어 떨어지지 않는 나머지는 결제한 사람이 부담합니다."
+      },
+      {
+        "title": "최소 송금",
+        "desc": "가장 많이 받을 사람과 보낼 사람을 차례로 이어 송금 횟수를 인원-1회 이하로 줄입니다."
+      },
+      {
+        "title": "송금 단위 맞추기",
+        "desc": "10원·100원·1,000원 단위로 반올림·올림·버림하고 생기는 차액을 알려 줍니다."
+      },
+      {
+        "title": "공유",
+        "desc": "카톡에 붙여넣기 좋은 문구와, 정산 내용을 주소에 담은 공유 링크를 만듭니다."
+      },
+      {
+        "title": "정산 여러 개 관리",
+        "desc": "정산을 여러 개 만들고 이름 바꾸기·복제·삭제(되돌리기)를 할 수 있습니다."
+      }
+    ],
+    "howto": [
+      "새 정산을 만들고 모임 사람들 이름을 넣습니다.",
+      "지출마다 항목, 금액, 낸 사람, 참여한 사람을 입력합니다.",
+      "결과 화면에서 누가 누구에게 얼마를 보내면 되는지 확인합니다.",
+      "정산 문구나 공유 링크를 복사해 단톡방에 보내고, 보낸 송금은 체크합니다."
+    ],
+    "name_en": "N-bbang Splitter",
+    "summary_en": "Enter who paid for what at a group outing and it works out the settlement with the fewest transfers. Exact to the won, no sign-up, stored only in your browser."
+  },
+  {
+    "id": "salary-ticker",
+    "name": "월급 티커",
+    "type": "web",
+    "status": "building",
+    "statusLabel": "배포 준비",
+    "since": "2026-12-11",
+    "category": "finance",
+    "tags": [
+      "월급 계산기",
+      "직장인",
+      "실시간",
+      "퇴근"
+    ],
+    "summary": "연봉·월급·시급을 넣으면 근무시간 동안 오늘 번 돈이 초 단위로 올라가는 직장인용 웹 서비스입니다. 퇴근 카운트다운과 월급날 D-day도 한 화면에 보여 줍니다.",
+    "features": [
+      {
+        "title": "3단계 시작 설정",
+        "desc": "급여 방식과 금액, 근무 요일·출퇴근·점심시간, 월급날을 차례로 정합니다. 예시 값으로 먼저 둘러볼 수도 있습니다."
+      },
+      {
+        "title": "실시간 오늘 번 돈",
+        "desc": "근무 중에는 큰 숫자가 끊임없이 올라가고, 점심시간에는 멈춥니다."
+      },
+      {
+        "title": "세후 추정",
+        "desc": "세전으로 넣으면 4대보험과 소득세를 반영한 대략적인 세후 금액으로도 계산합니다."
+      },
+      {
+        "title": "근무 상태별 화면",
+        "desc": "출근 전, 근무 중, 점심, 퇴근 후, 쉬는 날, 자정을 넘기는 야간 근무까지 따로 보여 줍니다."
+      },
+      {
+        "title": "야근 모드",
+        "desc": "퇴근 뒤 버튼 하나로 정한 배율(기본 1.5배)로 계속 쌓습니다."
+      },
+      {
+        "title": "퇴근·월급날 카운트다운",
+        "desc": "퇴근까지 남은 시간과 진행률 바, 이번 달 누적, 월급날 D-day를 보여 줍니다."
+      },
+      {
+        "title": "커피·국밥으로 환산",
+        "desc": "지금까지 번 돈이 아메리카노·국밥·치킨 몇 개인지 보여 주고 가격은 직접 바꿀 수 있습니다."
+      },
+      {
+        "title": "오늘의 수고 카드",
+        "desc": "공유용 이미지를 만들어 저장하거나 공유하고, 금액은 직접 켤 때만 들어갑니다."
+      }
+    ],
+    "howto": [
+      "급여 방식(연봉·월급·시급)과 금액을 넣습니다.",
+      "근무 요일, 출퇴근 시간, 점심시간, 월급날을 정합니다.",
+      "근무 시간 동안 화면을 켜 두면 오늘 번 돈이 실시간으로 올라갑니다.",
+      "숫자를 가리고 싶으면 H 키로 숨기고, 퇴근 후엔 오늘의 수고 카드를 저장합니다."
+    ],
+    "name_en": "Salary Ticker",
+    "summary_en": "Enter your annual, monthly or hourly pay and watch today's earnings tick up by the second during work hours, with a countdown to clock-out and to payday."
+  },
+  {
+    "id": "focus-room",
+    "name": "집중의 방",
+    "type": "web",
+    "status": "building",
+    "statusLabel": "배포 준비",
+    "since": "2026-12-11",
+    "category": "productivity",
+    "tags": [
+      "뽀모도로",
+      "백색소음",
+      "공부 타이머",
+      "집중"
+    ],
+    "summary": "빗소리·카페·파도·모닥불 같은 배경 소리를 브라우저에서 실시간으로 만들어 들려주는 뽀모도로 집중 타이머입니다. 오디오 파일도, 가입도 없습니다.",
+    "features": [
+      {
+        "title": "시계 링 뽀모도로 타이머",
+        "desc": "25·5, 50·10, 직접 설정 프리셋과 긴 휴식 간격을 고르고, 남은 시간이 빛나는 링으로 줄어듭니다. 탭이 뒤로 가도 시간이 어긋나지 않습니다."
+      },
+      {
+        "title": "실시간으로 만드는 배경 소리",
+        "desc": "빗소리, 카페 소음, 파도, 장작 타는 모닥불, 바람, 백색·핑크·브라운 노이즈를 Web Audio로 그 자리에서 만들어 섞습니다."
+      },
+      {
+        "title": "나만의 조합",
+        "desc": "소리마다 볼륨을 맞추고 추천 조합을 고르거나 내 조합을 저장해 불러옵니다."
+      },
+      {
+        "title": "소리에 맞춰 바뀌는 장면",
+        "desc": "가장 큰 소리에 따라 유리창 빗줄기, 카페 불빛, 달빛 수평선, 모닥불 불씨 같은 배경이 움직입니다."
+      },
+      {
+        "title": "단계별 색",
+        "desc": "집중은 밤빛과 앰버, 짧은 휴식은 새벽 청록, 긴 휴식은 아침 하늘색으로 천천히 바뀝니다."
+      },
+      {
+        "title": "집중 모드",
+        "desc": "F 키로 링과 시간만 남기고 나머지를 모두 숨깁니다."
+      },
+      {
+        "title": "할 일과 기록",
+        "desc": "오늘의 할 일에 집중 횟수가 쌓이고, 오늘·이번 주 집중 시간과 최근 7일 그래프를 봅니다."
+      },
+      {
+        "title": "단축키",
+        "desc": "Space 시작·일시정지, R 초기화, S 건너뛰기, M 음소거, F 집중 모드. 한글 입력 상태에서도 동작합니다."
+      }
+    ],
+    "howto": [
+      "집중·휴식 시간을 고르고 Space로 타이머를 시작합니다.",
+      "믹서에서 듣고 싶은 소리의 볼륨을 올려 섞습니다.",
+      "오늘의 할 일을 적고 '지금 할 일'로 정해 둡니다.",
+      "방해받기 싫으면 F 키로 집중 모드를 켭니다."
+    ],
+    "name_en": "Focus Room",
+    "summary_en": "A Pomodoro focus timer that generates rain, cafe, ocean, campfire and wind sounds live in the browser. No audio files, no sign-up."
+  },
+  {
+    "id": "year-recap",
+    "name": "2026 연말 결산 카드",
+    "type": "web",
+    "status": "building",
+    "statusLabel": "배포 준비",
+    "since": "2026-12-11",
+    "category": "creative",
+    "tags": [
+      "연말 결산",
+      "Wrapped",
+      "인스타 스토리",
+      "회고"
+    ],
+    "summary": "11개의 질문에 답하면 내 2026년이 스토리 슬라이드로 펼쳐지고, 인스타 스토리·피드에 바로 올릴 수 있는 연말 결산 카드(PNG)를 만들어 주는 웹 서비스입니다.",
+    "screenshots": [
+      {
+        "src": "/img/year-recap/card-winter.webp",
+        "caption": "겨울밤 테마 스토리 카드 (9:16)"
+      },
+      {
+        "src": "/img/year-recap/card-sunset.webp",
+        "caption": "노을 테마 스토리 카드 (9:16)"
+      },
+      {
+        "src": "/img/year-recap/card-aurora.webp",
+        "caption": "오로라 테마 스토리 카드 (9:16)"
+      },
+      {
+        "src": "/img/year-recap/card-film.webp",
+        "caption": "레트로 필름 테마 피드 카드 (1:1)"
+      }
+    ],
+    "features": [
+      {
+        "title": "한 화면에 한 질문",
+        "desc": "올해의 한 단어, 키워드 3개, 가장 잘한 일, 소비, 노래, 장소, 고마운 사람, 점수, 2027 다짐, 월별 기분 그래프를 차례로 답합니다."
+      },
+      {
+        "title": "자동 저장과 이어하기",
+        "desc": "입력할 때마다 저장되고 다시 열면 이어서 할 수 있습니다."
+      },
+      {
+        "title": "스토리 슬라이드",
+        "desc": "답에 따라 5~7장이 만들어지고, 탭·스와이프로 넘기며 점수와 기분 그래프가 움직입니다."
+      },
+      {
+        "title": "포스터 같은 결산 카드",
+        "desc": "올해의 단어를 크게, 점수·기분 티켓과 다짐 3개를 담은 카드를 스토리 9:16, 피드 1:1로 만듭니다."
+      },
+      {
+        "title": "테마 5종",
+        "desc": "겨울밤, 노을, 민트, 레트로 필름, 오로라. 테마마다 달·레트로 해·필름 구멍 같은 장식이 다릅니다."
+      },
+      {
+        "title": "바로 공유",
+        "desc": "지원하는 휴대폰에서는 바로 공유하고, 아니면 PNG로 저장합니다."
+      },
+      {
+        "title": "답은 내 기기에만",
+        "desc": "로그인도 서버도 없이 브라우저에만 저장합니다."
+      }
+    ],
+    "howto": [
+      "첫 화면에서 시작을 누르고 질문에 하나씩 답합니다.",
+      "답이 끝나면 내 2026년 스토리 슬라이드를 넘겨 봅니다.",
+      "카드 스튜디오에서 테마와 크기(스토리·피드)를 고릅니다.",
+      "카드를 저장하거나 공유해 인스타에 올립니다."
+    ],
+    "name_en": "2026 Year in Review Card",
+    "summary_en": "Answer 11 questions and your 2026 unfolds as story slides, then export a year-in-review card sized for Instagram stories or feed. Answers stay on your device."
   }
 ]
