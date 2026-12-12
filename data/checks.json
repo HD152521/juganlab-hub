@@ -26,5 +26,40 @@
       "주의: content script 가 모든 사이트에서 실행됩니다",
       "주의: 소스에서 eval() 사용 발견(직접 확인 필요)"
     ]
+  },
+  "menu-roulette": {
+    "url": "",
+    "key": "",
+    "date": "2026-12-12",
+    "result": "pass",
+    "items": []
+  },
+  "nbbang": {
+    "url": "",
+    "key": "",
+    "date": "2026-12-12",
+    "result": "pass",
+    "items": []
+  },
+  "salary-ticker": {
+    "url": "",
+    "key": "",
+    "date": "2026-12-12",
+    "result": "pass",
+    "items": []
+  },
+  "focus-room": {
+    "url": "",
+    "key": "",
+    "date": "2026-12-12",
+    "result": "pass",
+    "items": []
+  },
+  "year-recap": {
+    "url": "",
+    "key": "",
+    "date": "2026-12-12",
+    "result": "pass",
+    "items": []
   }
 }
