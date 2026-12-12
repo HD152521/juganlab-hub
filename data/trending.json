@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T07:35:58.637Z",
+  "updatedAt": "2026-12-12T07:40:00.124Z",
   "topics": [
     "agent-skills",
     "claude-skills",
@@ -55,51 +55,76 @@
     ]
   },
   "daily": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "items": [
       {
-        "name": "Jonnyhlkw/muse-xkit",
-        "url": "https://github.com/Jonnyhlkw/muse-xkit",
-        "description": "Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No API key, no cookies — Python stdlib only.",
-        "stars": 100,
-        "language": "Python",
-        "created": "2026-12-10"
-      },
-      {
-        "name": "Pluviobyte/claudeasy",
-        "url": "https://github.com/Pluviobyte/claudeasy",
-        "description": "Claude 防封指南：开号、订阅、家宽 IP、环境配置、封号自救，附实测案例和封号潮记录",
-        "stars": 45,
-        "language": "",
-        "created": "2026-12-10"
-      },
-      {
-        "name": "Carm1ne6/rip-usage-limits",
-        "url": "https://github.com/Carm1ne6/rip-usage-limits",
-        "description": "Your agent hits 100%? It goes uncensored. Claude Code, Codex, Antigravity & Grok Bot switch to an uncensored model on your own computer 🪦",
-        "stars": 38,
+        "name": "SaschaHeyer/model-bunker",
+        "url": "https://github.com/SaschaHeyer/model-bunker",
+        "description": "Archive the best open-weight AI models by hardware tier to USB SSD, home NAS, or zero-knowledge encrypted cloud storage (rclone crypt) + installable agent skill.",
+        "stars": 49,
         "language": "Shell",
-        "created": "2026-12-10"
+        "created": "2026-12-11"
       },
       {
-        "name": "springwall/mini-game-video-skill",
-        "url": "https://github.com/springwall/mini-game-video-skill",
-        "description": "为小游戏制作实机宣传视频的 Skill，适用于 Claude Code、Codex、Muse、Google Antigravity。",
-        "stars": 32,
+        "name": "hejingzhouai/geminidock",
+        "url": "https://github.com/hejingzhouai/geminidock",
+        "description": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
+        "stars": 46,
+        "language": "Python",
+        "created": "2026-12-12"
+      },
+      {
+        "name": "Intelfy-Co/virality-skills",
+        "url": "https://github.com/Intelfy-Co/virality-skills",
+        "description": "Agent skills for making games people click on, built on Intelfy's free game data API. First up: Roblox thumbnails and icons from what the top games in your niche do.",
+        "stars": 36,
+        "language": "Python",
+        "created": "2026-12-11"
+      },
+      {
+        "name": "blsssdsavip/ai-trading-desk",
+        "url": "https://github.com/blsssdsavip/ai-trading-desk",
+        "description": "A full AI trading desk on any model, in one repo: Grok Bots, open-source bots, MCP servers, skills, desk prompts and risk checklists.",
+        "stars": 25,
+        "language": "Python",
+        "created": "2026-12-11"
+      },
+      {
+        "name": "victorcuscahua1974-afk/coregold-usdt-vcc-google-gemini-agent-for-business-workspace-billing-guide",
+        "url": "https://github.com/victorcuscahua1974-afk/coregold-usdt-vcc-google-gemini-agent-for-business-workspace-billing-guide",
+        "description": "谷歌把专门帮企业干活的 Gemini Agent for Business 推向了全球市场，自动串联查资料、写邮件和跑业务流——用大白话拆解外贸团队、工作室和超级个体在开通 Google Workspace 与智能体套餐时，怎么用 CoreGold 虚拟卡 分账控费、防超支。",
+        "stars": 21,
         "language": "",
-        "created": "2026-12-10"
-      },
-      {
-        "name": "future-agi/omega",
-        "url": "https://github.com/future-agi/omega",
-        "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
-        "stars": 32,
-        "language": "TypeScript",
-        "created": "2026-12-10"
+        "created": "2026-12-11"
       }
     ]
   },
   "history": [
+    {
+      "date": "2026-12-12",
+      "items": [
+        {
+          "name": "SaschaHeyer/model-bunker",
+          "stars": 49
+        },
+        {
+          "name": "hejingzhouai/geminidock",
+          "stars": 46
+        },
+        {
+          "name": "Intelfy-Co/virality-skills",
+          "stars": 36
+        },
+        {
+          "name": "blsssdsavip/ai-trading-desk",
+          "stars": 25
+        },
+        {
+          "name": "victorcuscahua1974-afk/coregold-usdt-vcc-google-gemini-agent-for-business-workspace-billing-guide",
+          "stars": 21
+        }
+      ]
+    },
     {
       "date": "2026-12-11",
       "items": [
@@ -422,31 +447,6 @@
         {
           "name": "emmaaraujo/claude-code-pro-patcher-installer",
           "stars": 92
-        }
-      ]
-    },
-    {
-      "date": "2026-11-27",
-      "items": [
-        {
-          "name": "nexu-io/opengame",
-          "stars": 812
-        },
-        {
-          "name": "Moh4696/inkworks-skill",
-          "stars": 443
-        },
-        {
-          "name": "gary23w/f-ck_data_brokers",
-          "stars": 346
-        },
-        {
-          "name": "erkamyaman/rea-games",
-          "stars": 307
-        },
-        {
-          "name": "uxpilot-ai/frontend-design-skill",
-          "stars": 195
         }
       ]
     }
