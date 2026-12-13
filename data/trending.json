@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T07:40:00.124Z",
+  "updatedAt": "2026-12-13T05:56:22.731Z",
   "topics": [
     "agent-skills",
     "claude-skills",
@@ -9,97 +9,122 @@
     "prompt-engineering"
   ],
   "weekly": {
-    "date": "2026-12-06",
-    "from": "2026-11-28",
+    "date": "2026-12-13",
+    "from": "2026-12-06",
     "items": [
       {
-        "name": "wrong-nebula/forma",
-        "url": "https://github.com/wrong-nebula/forma",
-        "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-        "stars": 9603,
-        "language": "Rust",
-        "created": "2026-12-02"
-      },
-      {
-        "name": "okimesem1983/blender-ai-mcp-addon",
-        "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
-        "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripti",
-        "stars": 879,
-        "language": "",
-        "created": "2026-12-04"
-      },
-      {
-        "name": "mocasus/unprompted",
-        "url": "https://github.com/mocasus/unprompted",
-        "description": "Art-directed web design engine & anti-slop filter for AI coding agents: 7 WCAG-checked archetypes, Tailwind v4 & shadcn exporters, 67-check evidence gate + auto-fixer, and a 6-tool MCP server.",
-        "stars": 678,
+        "name": "HKUDS/Game-Anything",
+        "url": "https://github.com/HKUDS/Game-Anything",
+        "description": "Game-Anything: Play Games. Learn Anything",
+        "stars": 6621,
         "language": "JavaScript",
-        "created": "2026-11-29"
+        "created": "2026-12-06"
       },
       {
-        "name": "JamesDimachkie/make-the-film",
-        "url": "https://github.com/JamesDimachkie/make-the-film",
-        "description": "Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief",
-        "stars": 574,
+        "name": "Misakago/langcore-live2d-studio",
+        "url": "https://github.com/Misakago/langcore-live2d-studio",
+        "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+        "stars": 2964,
+        "language": "TypeScript",
+        "created": "2026-12-09"
+      },
+      {
+        "name": "liebridunin1973/meshmuse",
+        "url": "https://github.com/liebridunin1973/meshmuse",
+        "description": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+        "stars": 1438,
         "language": "",
-        "created": "2026-11-29"
+        "created": "2026-12-07"
       },
       {
-        "name": "xuliang2024/wechat-notify-agent",
-        "url": "https://github.com/xuliang2024/wechat-notify-agent",
-        "description": "企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification & push gateway",
-        "stars": 505,
-        "language": "Python",
-        "created": "2026-11-30"
+        "name": "warpdotdev/open-factory-spec",
+        "url": "https://github.com/warpdotdev/open-factory-spec",
+        "description": "Open Factory Spec is an open, declarative specification for building software factories.",
+        "stars": 1106,
+        "language": "",
+        "created": "2026-12-09"
+      },
+      {
+        "name": "erkamyaman/sleepytoken",
+        "url": "https://github.com/erkamyaman/sleepytoken",
+        "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+        "stars": 1098,
+        "language": "Rust",
+        "created": "2026-12-08"
       }
     ]
   },
   "daily": {
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "items": [
-      {
-        "name": "SaschaHeyer/model-bunker",
-        "url": "https://github.com/SaschaHeyer/model-bunker",
-        "description": "Archive the best open-weight AI models by hardware tier to USB SSD, home NAS, or zero-knowledge encrypted cloud storage (rclone crypt) + installable agent skill.",
-        "stars": 49,
-        "language": "Shell",
-        "created": "2026-12-11"
-      },
       {
         "name": "hejingzhouai/geminidock",
         "url": "https://github.com/hejingzhouai/geminidock",
         "description": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
-        "stars": 46,
+        "stars": 549,
         "language": "Python",
         "created": "2026-12-12"
       },
       {
-        "name": "Intelfy-Co/virality-skills",
-        "url": "https://github.com/Intelfy-Co/virality-skills",
-        "description": "Agent skills for making games people click on, built on Intelfy's free game data API. First up: Roblox thumbnails and icons from what the top games in your niche do.",
-        "stars": 36,
+        "name": "xsser/agx",
+        "url": "https://github.com/xsser/agx",
+        "description": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
+        "stars": 172,
         "language": "Python",
-        "created": "2026-12-11"
+        "created": "2026-12-12"
       },
       {
-        "name": "blsssdsavip/ai-trading-desk",
-        "url": "https://github.com/blsssdsavip/ai-trading-desk",
-        "description": "A full AI trading desk on any model, in one repo: Grok Bots, open-source bots, MCP servers, skills, desk prompts and risk checklists.",
-        "stars": 25,
-        "language": "Python",
-        "created": "2026-12-11"
+        "name": "flowith-ai/awesome-gpt-6.3-astra",
+        "url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra",
+        "description": "1,063 things people made with GPT-6.3 Astra on X, with covers, MP4s and how they were made, plus 46 resources. Updated as new works appear. Agents can search it with the included skill.",
+        "stars": 70,
+        "language": "JavaScript",
+        "created": "2026-12-12"
       },
       {
-        "name": "victorcuscahua1974-afk/coregold-usdt-vcc-google-gemini-agent-for-business-workspace-billing-guide",
-        "url": "https://github.com/victorcuscahua1974-afk/coregold-usdt-vcc-google-gemini-agent-for-business-workspace-billing-guide",
-        "description": "谷歌把专门帮企业干活的 Gemini Agent for Business 推向了全球市场，自动串联查资料、写邮件和跑业务流——用大白话拆解外贸团队、工作室和超级个体在开通 Google Workspace 与智能体套餐时，怎么用 CoreGold 虚拟卡 分账控费、防超支。",
-        "stars": 21,
-        "language": "",
-        "created": "2026-12-11"
+        "name": "proofofian/spendgate",
+        "url": "https://github.com/proofofian/spendgate",
+        "description": "A Cosmos SDK layer 1 where AI agents can spend from an owner's account only within on-chain limits: a per-payment cap, a daily cap that resets at 00:00 UTC, a recipient allowlist and an expiry, enforc",
+        "stars": 64,
+        "language": "Go",
+        "created": "2026-12-12"
+      },
+      {
+        "name": "RitOnchain/awesome-gpt-6.3-astra-trading",
+        "url": "https://github.com/RitOnchain/awesome-gpt-6.3-astra-trading",
+        "description": "Curated AI list to trade smarter with GPT-6.3 Astra: 37 skills, 109 one-click prompts, 1,100+ MCP servers & 1,050+ free tools.",
+        "stars": 32,
+        "language": "Python",
+        "created": "2026-12-12"
       }
     ]
   },
   "history": [
+    {
+      "date": "2026-12-13",
+      "items": [
+        {
+          "name": "hejingzhouai/geminidock",
+          "stars": 549
+        },
+        {
+          "name": "xsser/agx",
+          "stars": 172
+        },
+        {
+          "name": "flowith-ai/awesome-gpt-6.3-astra",
+          "stars": 70
+        },
+        {
+          "name": "proofofian/spendgate",
+          "stars": 64
+        },
+        {
+          "name": "RitOnchain/awesome-gpt-6.3-astra-trading",
+          "stars": 32
+        }
+      ]
+    },
     {
       "date": "2026-12-12",
       "items": [
@@ -422,31 +447,6 @@
         {
           "name": "Haruhi764/OmniSolidWorks-Skill",
           "stars": 87
-        }
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "items": [
-        {
-          "name": "gary23w/f-ck_data_brokers",
-          "stars": 631
-        },
-        {
-          "name": "sergiobanhos/generate-icons",
-          "stars": 173
-        },
-        {
-          "name": "f/family-migration-story",
-          "stars": 121
-        },
-        {
-          "name": "Emirborovac/phone-connector-for-claude",
-          "stars": 94
-        },
-        {
-          "name": "emmaaraujo/claude-code-pro-patcher-installer",
-          "stars": 92
         }
       ]
     }
