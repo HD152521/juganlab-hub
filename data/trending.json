@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T05:56:22.731Z",
+  "updatedAt": "2026-12-14T05:38:59.342Z",
   "topics": [
     "agent-skills",
     "claude-skills",
@@ -55,51 +55,76 @@
     ]
   },
   "daily": {
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "items": [
       {
-        "name": "hejingzhouai/geminidock",
-        "url": "https://github.com/hejingzhouai/geminidock",
-        "description": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
-        "stars": 549,
+        "name": "crispens/fanqiecli",
+        "url": "https://github.com/crispens/fanqiecli",
+        "description": "番茄CLI（fanqiecli）：番茄小说全平台阅读与批量下载工具 — 在线书城阅读器 + 免依赖单文件跨平台 CLI + AI Agent Skill（Claude Code / Codex / Cursor / Antigravity）。无需模拟器与 App，打开网页或一行命令搜书、看目录、并发导出 TXT。",
+        "stars": 96,
+        "language": "Shell",
+        "created": "2026-12-13"
+      },
+      {
+        "name": "erick-hj010/muse-self-guide",
+        "url": "https://github.com/erick-hj010/muse-self-guide",
+        "description": "把 Muse 用成班子：一个技能装上，她自己盘点、逐个问确认、一步步落地立班子，再逐个推荐安装可选技能，每日自升级等主人审核。",
+        "stars": 33,
+        "language": "",
+        "created": "2026-12-13"
+      },
+      {
+        "name": "jian935/wb-token-attributor",
+        "url": "https://github.com/jian935/wb-token-attributor",
+        "description": "把一次任务的 token 花费拆成固定注入税、上下文携带与输出三层，定位插件、记忆与上下文水位各占多少，给出可复算的整改方案。",
+        "stars": 24,
         "language": "Python",
-        "created": "2026-12-12"
+        "created": "2026-12-13"
       },
       {
-        "name": "xsser/agx",
-        "url": "https://github.com/xsser/agx",
-        "description": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
-        "stars": 172,
+        "name": "BorderLegendLevel/AI-Prompt-Preset-Library-Vault",
+        "url": "https://github.com/BorderLegendLevel/AI-Prompt-Preset-Library-Vault",
+        "description": "Offline Prompt Template & JSON Preset Manager for Windows 10/11: Organize, version, and search system prompts, coding templates, and structured workflows locally with hotkey copy.",
+        "stars": 20,
+        "language": "",
+        "created": "2026-12-13"
+      },
+      {
+        "name": "simonlin1212/Vibe-Quant",
+        "url": "https://github.com/simonlin1212/Vibe-Quant",
+        "description": "把这个仓库交给你的 AI Agent，就能在本机做 A 股回测。内置 41 条公开策略、65 个因子，支持数据清洗、多因子选股和交易复盘。Backtest China A-share strategies with your AI agent. 中文 · English · 한국어",
+        "stars": 19,
         "language": "Python",
-        "created": "2026-12-12"
-      },
-      {
-        "name": "flowith-ai/awesome-gpt-6.3-astra",
-        "url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra",
-        "description": "1,063 things people made with GPT-6.3 Astra on X, with covers, MP4s and how they were made, plus 46 resources. Updated as new works appear. Agents can search it with the included skill.",
-        "stars": 70,
-        "language": "JavaScript",
-        "created": "2026-12-12"
-      },
-      {
-        "name": "proofofian/spendgate",
-        "url": "https://github.com/proofofian/spendgate",
-        "description": "A Cosmos SDK layer 1 where AI agents can spend from an owner's account only within on-chain limits: a per-payment cap, a daily cap that resets at 00:00 UTC, a recipient allowlist and an expiry, enforc",
-        "stars": 64,
-        "language": "Go",
-        "created": "2026-12-12"
-      },
-      {
-        "name": "RitOnchain/awesome-gpt-6.3-astra-trading",
-        "url": "https://github.com/RitOnchain/awesome-gpt-6.3-astra-trading",
-        "description": "Curated AI list to trade smarter with GPT-6.3 Astra: 37 skills, 109 one-click prompts, 1,100+ MCP servers & 1,050+ free tools.",
-        "stars": 32,
-        "language": "Python",
-        "created": "2026-12-12"
+        "created": "2026-12-13"
       }
     ]
   },
   "history": [
+    {
+      "date": "2026-12-14",
+      "items": [
+        {
+          "name": "crispens/fanqiecli",
+          "stars": 96
+        },
+        {
+          "name": "erick-hj010/muse-self-guide",
+          "stars": 33
+        },
+        {
+          "name": "jian935/wb-token-attributor",
+          "stars": 24
+        },
+        {
+          "name": "BorderLegendLevel/AI-Prompt-Preset-Library-Vault",
+          "stars": 20
+        },
+        {
+          "name": "simonlin1212/Vibe-Quant",
+          "stars": 19
+        }
+      ]
+    },
     {
       "date": "2026-12-13",
       "items": [
@@ -422,31 +447,6 @@
         {
           "name": "matheusmongarde/pagecraft",
           "stars": 34
-        }
-      ]
-    },
-    {
-      "date": "2026-11-29",
-      "items": [
-        {
-          "name": "lawrencec8996/claude-code-desktop-suite",
-          "stars": 195
-        },
-        {
-          "name": "CodeGeek04/agent-desktop-fleet",
-          "stars": 130
-        },
-        {
-          "name": "lumtekvn/lumreels",
-          "stars": 94
-        },
-        {
-          "name": "Emirborovac/phone-connector-for-claude",
-          "stars": 93
-        },
-        {
-          "name": "Haruhi764/OmniSolidWorks-Skill",
-          "stars": 87
         }
       ]
     }
