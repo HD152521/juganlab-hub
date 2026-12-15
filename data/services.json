@@ -429,5 +429,81 @@
     ],
     "name_en": "2026 Year in Review Card",
     "summary_en": "Answer 11 questions and your 2026 unfolds as story slides, then export a year-in-review card sized for Instagram stories or feed. Answers stay on your device."
+  },
+  {
+    "id": "glow-up",
+    "name": "다시, 나",
+    "type": "web",
+    "status": "building",
+    "statusLabel": "배포 준비",
+    "since": "2026-12-15",
+    "category": "life",
+    "tags": [
+      "이별",
+      "회복",
+      "마음 일기",
+      "글로우업"
+    ],
+    "summary": "헤어진 다음 날부터 쓰는 회복 다이어리입니다. 하루 3개 작은 미션과 마음 날씨를 기록하고, 하고 싶은 말은 보내지 않는 편지로 날려 보내며 레벨을 올립니다.",
+    "screenshots": [
+      {
+        "src": "/img/glow-up/today.webp",
+        "caption": "오늘 탭: 이별 D+N, 레벨, 오늘의 미션"
+      },
+      {
+        "src": "/img/glow-up/mood.webp",
+        "caption": "마음 탭: 마음 날씨와 최근 4주 달력"
+      },
+      {
+        "src": "/img/glow-up/urge.webp",
+        "caption": "연락하고 싶을 때 10분 같이 버티기"
+      },
+      {
+        "src": "/img/glow-up/card-sunset.webp",
+        "caption": "공유용 글로우업 카드 (노을)"
+      }
+    ],
+    "features": [
+      {
+        "title": "이별 D+N, 또는 며칠째",
+        "desc": "헤어진 날을 적으면 D+N으로, 떠올리기 싫으면 건너뛰고 글로우업 며칠째로 셉니다."
+      },
+      {
+        "title": "하루 3개 작은 미션",
+        "desc": "몸·공간·사람·재미·마음 중 서로 다른 종류로 날마다 골라 주고, 힘든 미션은 하루 3번까지 바꿀 수 있습니다."
+      },
+      {
+        "title": "글로우업 레벨",
+        "desc": "미션, 마음 기록, 편지, 연락 참기가 경험치가 되어 이불 속 동굴인에서 완전 새로운 나까지 8단계로 오릅니다."
+      },
+      {
+        "title": "마음 날씨",
+        "desc": "폭풍우부터 맑음까지 다섯 단계와 한 줄 메모를 남기고, 최근 4주를 달력으로 봅니다."
+      },
+      {
+        "title": "안 보내는 편지",
+        "desc": "하고 싶은 말을 쓰고 종이비행기·불태우기·비눗방울로 날려 보냅니다. 내용은 저장하지 않습니다."
+      },
+      {
+        "title": "연락하고 싶을 때",
+        "desc": "보내기 전에 10분 타이머와 그동안 해볼 것을 보여 주고, 못 참아도 다그치지 않습니다."
+      },
+      {
+        "title": "글로우업 카드",
+        "desc": "레벨과 기록을 담은 공유 이미지를 세 가지 색으로 만듭니다. 메모와 편지 내용은 들어가지 않습니다."
+      },
+      {
+        "title": "기록은 내 기기에만",
+        "desc": "가입도 서버도 없이 브라우저에만 저장하고, 전 연인의 이름이나 연락처는 묻지 않습니다."
+      }
+    ],
+    "howto": [
+      "닉네임과 헤어진 날을 적고 시작합니다 (둘 다 건너뛸 수 있습니다).",
+      "오늘 탭에서 미션을 하나씩 해 봅니다.",
+      "마음 탭에서 오늘 마음 날씨를 고릅니다.",
+      "연락하고 싶을 땐 연락하고 싶어 버튼을 눌러 10분만 버텨 봅니다."
+    ],
+    "name_en": "Again, Me",
+    "summary_en": "A recovery diary for the days after a breakup: three small missions a day, a mood log, unsent letters you release, and a 10-minute pause before texting your ex. Everything stays on your device."
   }
 ]

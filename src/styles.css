@@ -2833,15 +2833,37 @@ h1, h2, h3 { word-break: keep-all; text-wrap: balance; }
 .ph-slot .ph-glyph { font-size: 2.6rem; font-weight: 400; }
 a.exp-slot:hover .ph-slot, a.exp-slot:focus-visible .ph-slot { color: var(--signal-text); }
 
+/* 휴대폰에서는 작품을 한 줄씩: 작은 아이콘 + 이름 + 한 줄 소개 + 분야·상태 */
 @media (max-width: 560px) {
-  .experiments { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
-  .exp-body { padding: 10px; }
-  .exp-c h3 { font-size: 1rem; }
-  .exp-c p { font-size: 0.8rem; -webkit-line-clamp: 3; }
-  .exp-c .exp-top { flex-direction: column; align-items: flex-start; gap: 6px; }
-  .exp-c .exp-meta { flex-direction: column; gap: 4px; font-size: 0.68rem; }
-  .ph-glyph { font-size: 1.9rem; }
-  .ph[data-type='app'] .ph-glyph { width: 42px; height: 70px; }
+  .experiments { grid-template-columns: minmax(0, 1fr); gap: 0; border-top: 1px solid var(--line); }
+  .exp-c {
+    display: grid;
+    grid-template-columns: 52px minmax(0, 1fr);
+    column-gap: 14px;
+    align-items: center;
+    padding: 14px 4px;
+    border: 0;
+    border-bottom: 1px solid var(--line);
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+  }
+  .exp-c:hover, .exp.exp-c:not(.pending):hover, a.exp.exp-c:hover, a.exp.exp-c:focus-visible { transform: none; border-color: var(--line); background: var(--signal-soft); }
+  .exp-c .exp-thumb { width: 52px; height: 52px; aspect-ratio: 1; border: 0; border-radius: 14px; }
+  .exp-c .ph::before, .exp-c .ph::after, .exp-c .ph-kind { display: none; }
+  .exp-c .ph-glyph,
+  .exp-c .ph[data-type='app'] .ph-glyph,
+  .exp-c .ph[data-type='extension'] .ph-glyph { width: auto; height: auto; border: 0; font-size: 1.35rem; }
+  .exp-c .exp-body { padding: 0; }
+  .exp-c h3 { order: 1; margin: 0; font-size: 1rem; line-height: 1.35; }
+  .exp-c p { order: 2; margin-top: 2px; font-size: 0.82rem; -webkit-line-clamp: 1; }
+  .exp-c .exp-top { order: 3; flex-direction: row; justify-content: flex-start; align-items: center; gap: 8px; margin-top: 6px; font-size: 0.7rem; }
+  .exp-c .exp-top .status { padding: 1px 8px; }
+  .exp-c .exp-meta { display: none; }
+  .exp-slot { border-bottom-style: dashed; }
+  .exp-slot .ph-slot { border: 1px dashed var(--line); }
+  .exp-slot .ph-slot .ph-glyph { font-size: 1.5rem; }
+}
 }
 
 /* ── 작품 페이지: 스크린샷·사용법 이미지·외부 링크 안내 ── */
