@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T11:59:07.886Z",
+  "updatedAt": "2026-12-16T07:22:35.747Z",
   "topics": [
     "agent-skills",
     "claude-skills",
@@ -55,51 +55,76 @@
     ]
   },
   "daily": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "items": [
-      {
-        "name": "A7s-AI/a7s-builder",
-        "url": "https://github.com/A7s-AI/a7s-builder",
-        "description": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & a7S growth. (MIT)",
-        "stars": 119,
-        "language": "TypeScript",
-        "created": "2026-12-14"
-      },
-      {
-        "name": "DrHazemAli/well-architected",
-        "url": "https://github.com/DrHazemAli/well-architected",
-        "description": "Well Architected is a complete architectural framework for mission-critical software: principles, references, decision records, SLIs and error budgets, deterministic checks, tools, guardrails and a CL",
-        "stars": 111,
-        "language": "Python",
-        "created": "2026-12-14"
-      },
       {
         "name": "EschatiaLabs/localdive",
         "url": "https://github.com/EschatiaLabs/localdive",
-        "description": "The open source alternative to OpenAI Skydive: audio computer use for Mac, Windows and Linux, all on your machine. Talk to your computer. A decision model picks each action, Deixis points and clicks, ",
-        "stars": 108,
+        "description": "The fully local, free and open source alternative to OpenAI Skydive: audio computer use for Mac, Windows and Linux, all on your machine. Talk to your computer. A decision model picks each action,Deixi",
+        "stars": 228,
         "language": "Python",
         "created": "2026-12-15"
       },
       {
-        "name": "oil-oil/xhs-check",
-        "url": "https://github.com/oil-oil/xhs-check",
-        "description": "小红书过审与防限流检查 Agent Skill：专为 AI 博主打造的视频、字幕与封面发前质检工具，结合本地 OCR、AI 上下文盲评与个人历史数据校准，避免敏感词误杀 | Xiaohongshu (XHS) pre-publish audit skill",
-        "stars": 103,
+        "name": "CharlieDreemur/Anyone3D",
+        "url": "https://github.com/CharlieDreemur/Anyone3D",
+        "description": "A portrait to an editable 3D head in Blender. An agent skill for expression sheets, face fitting, shape keys and modeled mouth geometry.",
+        "stars": 144,
         "language": "Python",
-        "created": "2026-12-14"
+        "created": "2026-12-15"
       },
       {
-        "name": "opendev50/devart-dbforge-studio-sql-server-7",
-        "url": "https://github.com/opendev50/devart-dbforge-studio-sql-server-7",
-        "description": "For SQL Server database developers, Devart dbForge Studio for SQL Server is the Windows IDE that handles schema design, query building, and data editing in one place.",
-        "stars": 72,
-        "language": "Rust",
-        "created": "2026-12-14"
+        "name": "TianyuCodings/NanoSkydive",
+        "url": "https://github.com/TianyuCodings/NanoSkydive",
+        "description": "A nano Skydive for macOS and Linux: two off-the-shelf vision models and one tiny loop that drive your desktop, a web page or a robot arm. ~900 lines, no app, no training.",
+        "stars": 105,
+        "language": "Python",
+        "created": "2026-12-15"
+      },
+      {
+        "name": "TalonSummonerCarve/cursor-ai-agent-skills",
+        "url": "https://github.com/TalonSummonerCarve/cursor-ai-agent-skills",
+        "description": "Cursor AI Agent Skills is a modular configuration toolkit that extends the Cursor AI code editor with reusable domain workflows, custom rule sets, and automated task instructions. Developers use it to",
+        "stars": 35,
+        "language": "Python",
+        "created": "2026-12-15"
+      },
+      {
+        "name": "justrach/firelang",
+        "url": "https://github.com/justrach/firelang",
+        "description": "A programming language for AI agents, built to evolve. Fire checks contracts, compiles to native code and WebAssembly, and lets agents build on each other’s optimizations.",
+        "stars": 33,
+        "language": "Shell",
+        "created": "2026-12-15"
       }
     ]
   },
   "history": [
+    {
+      "date": "2026-12-16",
+      "items": [
+        {
+          "name": "EschatiaLabs/localdive",
+          "stars": 228
+        },
+        {
+          "name": "CharlieDreemur/Anyone3D",
+          "stars": 144
+        },
+        {
+          "name": "TianyuCodings/NanoSkydive",
+          "stars": 105
+        },
+        {
+          "name": "TalonSummonerCarve/cursor-ai-agent-skills",
+          "stars": 35
+        },
+        {
+          "name": "justrach/firelang",
+          "stars": 33
+        }
+      ]
+    },
     {
       "date": "2026-12-15",
       "items": [
@@ -422,31 +447,6 @@
         {
           "name": "yaojingang/boss-ai",
           "stars": 47
-        }
-      ]
-    },
-    {
-      "date": "2026-12-01",
-      "items": [
-        {
-          "name": "xuliang2024/wechat-notify-agent",
-          "stars": 55
-        },
-        {
-          "name": "bekov001/dsh-android",
-          "stars": 36
-        },
-        {
-          "name": "mastof/ShortsStudio",
-          "stars": 28
-        },
-        {
-          "name": "SyedAliAsghar-512/touchbar-claude",
-          "stars": 17
-        },
-        {
-          "name": "liu-x-x-lab/rcodex",
-          "stars": 17
         }
       ]
     }
