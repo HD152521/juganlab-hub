@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T07:22:35.747Z",
+  "updatedAt": "2026-12-16T22:36:57.879Z",
   "topics": [
     "agent-skills",
     "claude-skills",
@@ -55,21 +55,37 @@
     ]
   },
   "daily": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "items": [
+      {
+        "name": "icodehq/icode-dive",
+        "url": "https://github.com/icodehq/icode-dive",
+        "description": "Open-source alternative to OpenAI Skydive: voice-first, local-first computer-use harness with agent voice for Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, Cline, Amp, Qwen Code, G",
+        "stars": 505,
+        "language": "Go",
+        "created": "2026-12-15"
+      },
       {
         "name": "EschatiaLabs/localdive",
         "url": "https://github.com/EschatiaLabs/localdive",
         "description": "The fully local, free and open source alternative to OpenAI Skydive: audio computer use for Mac, Windows and Linux, all on your machine. Talk to your computer. A decision model picks each action,Deixi",
-        "stars": 228,
+        "stars": 307,
         "language": "Python",
         "created": "2026-12-15"
+      },
+      {
+        "name": "TiElixir/blender-anything",
+        "url": "https://github.com/TiElixir/blender-anything",
+        "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+        "stars": 225,
+        "language": "Python",
+        "created": "2026-12-16"
       },
       {
         "name": "CharlieDreemur/Anyone3D",
         "url": "https://github.com/CharlieDreemur/Anyone3D",
         "description": "A portrait to an editable 3D head in Blender. An agent skill for expression sheets, face fitting, shape keys and modeled mouth geometry.",
-        "stars": 144,
+        "stars": 209,
         "language": "Python",
         "created": "2026-12-15"
       },
@@ -77,29 +93,38 @@
         "name": "TianyuCodings/NanoSkydive",
         "url": "https://github.com/TianyuCodings/NanoSkydive",
         "description": "A nano Skydive for macOS and Linux: two off-the-shelf vision models and one tiny loop that drive your desktop, a web page or a robot arm. ~900 lines, no app, no training.",
-        "stars": 105,
+        "stars": 114,
         "language": "Python",
-        "created": "2026-12-15"
-      },
-      {
-        "name": "TalonSummonerCarve/cursor-ai-agent-skills",
-        "url": "https://github.com/TalonSummonerCarve/cursor-ai-agent-skills",
-        "description": "Cursor AI Agent Skills is a modular configuration toolkit that extends the Cursor AI code editor with reusable domain workflows, custom rule sets, and automated task instructions. Developers use it to",
-        "stars": 35,
-        "language": "Python",
-        "created": "2026-12-15"
-      },
-      {
-        "name": "justrach/firelang",
-        "url": "https://github.com/justrach/firelang",
-        "description": "A programming language for AI agents, built to evolve. Fire checks contracts, compiles to native code and WebAssembly, and lets agents build on each other’s optimizations.",
-        "stars": 33,
-        "language": "Shell",
         "created": "2026-12-15"
       }
     ]
   },
   "history": [
+    {
+      "date": "2026-12-17",
+      "items": [
+        {
+          "name": "icodehq/icode-dive",
+          "stars": 505
+        },
+        {
+          "name": "EschatiaLabs/localdive",
+          "stars": 307
+        },
+        {
+          "name": "TiElixir/blender-anything",
+          "stars": 225
+        },
+        {
+          "name": "CharlieDreemur/Anyone3D",
+          "stars": 209
+        },
+        {
+          "name": "TianyuCodings/NanoSkydive",
+          "stars": 114
+        }
+      ]
+    },
     {
       "date": "2026-12-16",
       "items": [
@@ -422,31 +447,6 @@
         {
           "name": "ssamuels8/vigil-mcp",
           "stars": 37
-        }
-      ]
-    },
-    {
-      "date": "2026-12-02",
-      "items": [
-        {
-          "name": "criptogus/juridico-open",
-          "stars": 66
-        },
-        {
-          "name": "matheusmongarde/zapflow",
-          "stars": 62
-        },
-        {
-          "name": "OrrrGE/cos-topconf-skill",
-          "stars": 56
-        },
-        {
-          "name": "WoYun520/codefilm-studio",
-          "stars": 49
-        },
-        {
-          "name": "yaojingang/boss-ai",
-          "stars": 47
         }
       ]
     }
