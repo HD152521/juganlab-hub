@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T22:36:57.879Z",
+  "updatedAt": "2026-12-17T19:42:01.550Z",
   "topics": [
     "agent-skills",
     "claude-skills",
@@ -55,51 +55,76 @@
     ]
   },
   "daily": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "items": [
-      {
-        "name": "icodehq/icode-dive",
-        "url": "https://github.com/icodehq/icode-dive",
-        "description": "Open-source alternative to OpenAI Skydive: voice-first, local-first computer-use harness with agent voice for Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, Cline, Amp, Qwen Code, G",
-        "stars": 505,
-        "language": "Go",
-        "created": "2026-12-15"
-      },
-      {
-        "name": "EschatiaLabs/localdive",
-        "url": "https://github.com/EschatiaLabs/localdive",
-        "description": "The fully local, free and open source alternative to OpenAI Skydive: audio computer use for Mac, Windows and Linux, all on your machine. Talk to your computer. A decision model picks each action,Deixi",
-        "stars": 307,
-        "language": "Python",
-        "created": "2026-12-15"
-      },
       {
         "name": "TiElixir/blender-anything",
         "url": "https://github.com/TiElixir/blender-anything",
         "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
-        "stars": 225,
+        "stars": 545,
         "language": "Python",
         "created": "2026-12-16"
       },
       {
-        "name": "CharlieDreemur/Anyone3D",
-        "url": "https://github.com/CharlieDreemur/Anyone3D",
-        "description": "A portrait to an editable 3D head in Blender. An agent skill for expression sheets, face fitting, shape keys and modeled mouth geometry.",
-        "stars": 209,
-        "language": "Python",
-        "created": "2026-12-15"
+        "name": "xuliang2024/lowb",
+        "url": "https://github.com/xuliang2024/lowb",
+        "description": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price ",
+        "stars": 189,
+        "language": "TypeScript",
+        "created": "2026-12-16"
       },
       {
-        "name": "TianyuCodings/NanoSkydive",
-        "url": "https://github.com/TianyuCodings/NanoSkydive",
-        "description": "A nano Skydive for macOS and Linux: two off-the-shelf vision models and one tiny loop that drive your desktop, a web page or a robot arm. ~900 lines, no app, no training.",
-        "stars": 114,
-        "language": "Python",
-        "created": "2026-12-15"
+        "name": "witnesstodark/broken-sky",
+        "url": "https://github.com/witnesstodark/broken-sky",
+        "description": "World of Oldcraft: The Broken Sky. An online MMO in Unreal Engine 5.9, built with AI agents. Play it, take it apart, build on it.",
+        "stars": 182,
+        "language": "C++",
+        "created": "2026-12-16"
+      },
+      {
+        "name": "phannho1232/bct-compliance",
+        "url": "https://github.com/phannho1232/bct-compliance",
+        "description": "Skill AI chuẩn hóa website TMĐT Việt Nam theo NĐ 248/2026: 8 trang chính sách theo cổng online.gov.vn, footer pháp nhân, xuất PDF hồ sơ, xác minh web thật",
+        "stars": 77,
+        "language": "JavaScript",
+        "created": "2026-12-16"
+      },
+      {
+        "name": "vbc-official/vn-tmdt-compliance",
+        "url": "https://github.com/vbc-official/vn-tmdt-compliance",
+        "description": "VN TMĐT Compliance - Bộ công cụ & AI Skill chuẩn hóa pháp lý website Thương mại điện tử Việt Nam theo Luật TMĐT 2025, Nghị định 248/2026/NĐ-CP & Nghị định 30/2020/NĐ-CP",
+        "stars": 66,
+        "language": "HTML",
+        "created": "2026-12-17"
       }
     ]
   },
   "history": [
+    {
+      "date": "2026-12-18",
+      "items": [
+        {
+          "name": "TiElixir/blender-anything",
+          "stars": 545
+        },
+        {
+          "name": "xuliang2024/lowb",
+          "stars": 189
+        },
+        {
+          "name": "witnesstodark/broken-sky",
+          "stars": 182
+        },
+        {
+          "name": "phannho1232/bct-compliance",
+          "stars": 77
+        },
+        {
+          "name": "vbc-official/vn-tmdt-compliance",
+          "stars": 66
+        }
+      ]
+    },
     {
       "date": "2026-12-17",
       "items": [
@@ -422,31 +447,6 @@
         {
           "name": "EL4CTEO/rust-blender-mcp",
           "stars": 85
-        }
-      ]
-    },
-    {
-      "date": "2026-12-04",
-      "items": [
-        {
-          "name": "wrong-nebula/forma",
-          "stars": 3850
-        },
-        {
-          "name": "matheusmongarde/zapflow",
-          "stars": 307
-        },
-        {
-          "name": "ra2k1o2pewvd/Agent-Git",
-          "stars": 45
-        },
-        {
-          "name": "svetlovtech/capsa",
-          "stars": 44
-        },
-        {
-          "name": "ssamuels8/vigil-mcp",
-          "stars": 37
         }
       ]
     }
