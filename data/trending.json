@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T19:42:01.550Z",
+  "updatedAt": "2026-12-18T19:43:29.646Z",
   "topics": [
     "agent-skills",
     "claude-skills",
@@ -55,51 +55,76 @@
     ]
   },
   "daily": {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "items": [
       {
-        "name": "TiElixir/blender-anything",
-        "url": "https://github.com/TiElixir/blender-anything",
-        "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
-        "stars": 545,
+        "name": "web-casa/divemakeup",
+        "url": "https://github.com/web-casa/divemakeup",
+        "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & ",
+        "stars": 684,
+        "language": "Go",
+        "created": "2026-12-17"
+      },
+      {
+        "name": "ndragun92/gamedev-craft",
+        "url": "https://github.com/ndragun92/gamedev-craft",
+        "description": "Practical game development skills and guidelines for AI coding agents. Lessons from building and shipping real games. Compatible with Claude Code, Codex and other AI agents.",
+        "stars": 158,
         "language": "Python",
-        "created": "2026-12-16"
+        "created": "2026-12-17"
       },
       {
-        "name": "xuliang2024/lowb",
-        "url": "https://github.com/xuliang2024/lowb",
-        "description": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price ",
-        "stars": 189,
-        "language": "TypeScript",
-        "created": "2026-12-16"
+        "name": "cayden970207/nb3-pixel-scene-craft",
+        "url": "https://github.com/cayden970207/nb3-pixel-scene-craft",
+        "description": "🏛️ Nano Banana 3 Pixel Scene Craft — Turn 3D orthographic greyboxes or 2D layouts into razor-sharp 5.25x hand-pixeled 2:1 isometric game scenes with (+0, +0) lock, zero tile seams & lossless prop pat",
+        "stars": 149,
+        "language": "Python",
+        "created": "2026-12-17"
       },
       {
-        "name": "witnesstodark/broken-sky",
-        "url": "https://github.com/witnesstodark/broken-sky",
-        "description": "World of Oldcraft: The Broken Sky. An online MMO in Unreal Engine 5.9, built with AI agents. Play it, take it apart, build on it.",
-        "stars": 182,
-        "language": "C++",
-        "created": "2026-12-16"
+        "name": "cayden970207/pixel-barista",
+        "url": "https://github.com/cayden970207/pixel-barista",
+        "description": "☕ Pixel Barista — Curated compilation of independent studio-grade pixel-art game AI Agent skills, shaders & indie tools (Characters · Isometric Scenes · 2.5D Water & Layers).",
+        "stars": 112,
+        "language": "",
+        "created": "2026-12-17"
       },
       {
-        "name": "phannho1232/bct-compliance",
-        "url": "https://github.com/phannho1232/bct-compliance",
-        "description": "Skill AI chuẩn hóa website TMĐT Việt Nam theo NĐ 248/2026: 8 trang chính sách theo cổng online.gov.vn, footer pháp nhân, xuất PDF hồ sơ, xác minh web thật",
-        "stars": 77,
-        "language": "JavaScript",
-        "created": "2026-12-16"
-      },
-      {
-        "name": "vbc-official/vn-tmdt-compliance",
-        "url": "https://github.com/vbc-official/vn-tmdt-compliance",
-        "description": "VN TMĐT Compliance - Bộ công cụ & AI Skill chuẩn hóa pháp lý website Thương mại điện tử Việt Nam theo Luật TMĐT 2025, Nghị định 248/2026/NĐ-CP & Nghị định 30/2020/NĐ-CP",
-        "stars": 66,
-        "language": "HTML",
+        "name": "erkamyaman/rustify",
+        "url": "https://github.com/erkamyaman/rustify",
+        "description": "Pick a repo. Bring your own AI. Port a function, CLI or HTTP server to Rust on your Mac and check it against the original with Rust Anything.",
+        "stars": 109,
+        "language": "Rust",
         "created": "2026-12-17"
       }
     ]
   },
   "history": [
+    {
+      "date": "2026-12-19",
+      "items": [
+        {
+          "name": "web-casa/divemakeup",
+          "stars": 684
+        },
+        {
+          "name": "ndragun92/gamedev-craft",
+          "stars": 158
+        },
+        {
+          "name": "cayden970207/nb3-pixel-scene-craft",
+          "stars": 149
+        },
+        {
+          "name": "cayden970207/pixel-barista",
+          "stars": 112
+        },
+        {
+          "name": "erkamyaman/rustify",
+          "stars": 109
+        }
+      ]
+    },
     {
       "date": "2026-12-18",
       "items": [
@@ -422,31 +447,6 @@
         {
           "name": "nazribenla/jastxmarket",
           "stars": 194
-        }
-      ]
-    },
-    {
-      "date": "2026-12-05",
-      "items": [
-        {
-          "name": "AvalancheTurkey/Claude-BugHunter-Lite",
-          "stars": 210
-        },
-        {
-          "name": "CityChampionBoutique/orca-community",
-          "stars": 210
-        },
-        {
-          "name": "Beingmogutter/t3code-extended",
-          "stars": 208
-        },
-        {
-          "name": "okimesem1983/blender-ai-mcp-addon",
-          "stars": 208
-        },
-        {
-          "name": "EL4CTEO/rust-blender-mcp",
-          "stars": 85
         }
       ]
     }
