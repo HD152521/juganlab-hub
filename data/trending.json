@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T19:05:35.157Z",
+  "updatedAt": "2026-12-20T19:17:08.273Z",
   "topics": [
     "agent-skills",
     "claude-skills",
@@ -55,51 +55,76 @@
     ]
   },
   "daily": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "items": [
       {
-        "name": "Bndrwe/bob",
-        "url": "https://github.com/Bndrwe/bob",
-        "description": "3D modeling, lighting and path-tracing engine built for AI agents. One 1.02 MB file. Up to 497x faster than Blender.",
-        "stars": 909,
+        "name": "Sudhendra/pretrain-index",
+        "url": "https://github.com/Sudhendra/pretrain-index",
+        "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+        "stars": 539,
+        "language": "TypeScript",
+        "created": "2026-12-19"
+      },
+      {
+        "name": "ShuaixinHuang/sculta-rattle",
+        "url": "https://github.com/ShuaixinHuang/sculta-rattle",
+        "description": "Sculta is an open-source 3D modeling engine built with Rattle. AI assistants use MCP to design parametric parts, edit models, and check mechanical assemblies for interference.",
+        "stars": 134,
         "language": "Python",
-        "created": "2026-12-18"
+        "created": "2026-12-19"
       },
       {
-        "name": "nekt0/free-trading-apis",
-        "url": "https://github.com/nekt0/free-trading-apis",
-        "description": "OpenTape — 42 free trading API endpoints from 12 providers. Track forecasts for 20 crypto markets, backtest six spot strategies with adjustable risk and export bot prompts with MCP.",
-        "stars": 234,
-        "language": "JavaScript",
-        "created": "2026-12-18"
+        "name": "vreauestimare/vreauestimare-mcp",
+        "url": "https://github.com/vreauestimare/vreauestimare-mcp",
+        "description": "VreauEstimare pentru firme: an open-source MCP server that lets an AI assistant find a Romanian business's page on VreauEstimare.ro and claim it, or sign up a new business, for a person at that busine",
+        "stars": 72,
+        "language": "TypeScript",
+        "created": "2026-12-19"
       },
       {
-        "name": "DanteboIz420/immersive-section-skill",
-        "url": "https://github.com/DanteboIz420/immersive-section-skill",
-        "description": "Free skill for Claude and ChatGPT: turn one reference image and a messy idea into a 3D, scroll-driven website section. By Oversight Supply.",
-        "stars": 184,
-        "language": "",
-        "created": "2026-12-18"
-      },
-      {
-        "name": "jiajinchen211320-alt/muse-hot-dance-director",
-        "url": "https://github.com/jiajinchen211320-alt/muse-hot-dance-director",
-        "description": "Muse 热舞短片导演 Skill：参考图+一句话生成10秒竖屏热舞提示词，构图锁死、五锚点、抽帧验收。抖音1.36万粉、9.87万赞、单条最高36.2万播放的真实方法论。",
-        "stars": 93,
+        "name": "stvlynn/build-live2d",
+        "url": "https://github.com/stvlynn/build-live2d",
+        "description": "Live2D production skill for AI agents, from character turnarounds to Cubism rigging and frame-by-frame VTube Studio review.",
+        "stars": 56,
         "language": "Python",
-        "created": "2026-12-18"
+        "created": "2026-12-19"
       },
       {
-        "name": "andyhuo520/ink-in-motion",
-        "url": "https://github.com/andyhuo520/ink-in-motion",
-        "description": "万物入画 · Ink in Motion | 中国工艺微距短片 Skill，含 20 支案例和中英文指南。Create short films with ink, porcelain, embroidery and paper cutting. Explore 20 films and bilingual guides. HappyWan 720p · Kling 4.5 Preview 1080",
-        "stars": 89,
+        "name": "Naton1/printer",
+        "url": "https://github.com/Naton1/printer",
+        "description": "Self-hosted runtime for long-lived, autonomous LLM trading agents, each with its own memory, risk limits, and position book, plus background monitoring and reviews. Records every agent run, tool call,",
+        "stars": 50,
         "language": "Python",
-        "created": "2026-12-18"
+        "created": "2026-12-19"
       }
     ]
   },
   "history": [
+    {
+      "date": "2026-12-21",
+      "items": [
+        {
+          "name": "Sudhendra/pretrain-index",
+          "stars": 539
+        },
+        {
+          "name": "ShuaixinHuang/sculta-rattle",
+          "stars": 134
+        },
+        {
+          "name": "vreauestimare/vreauestimare-mcp",
+          "stars": 72
+        },
+        {
+          "name": "stvlynn/build-live2d",
+          "stars": 56
+        },
+        {
+          "name": "Naton1/printer",
+          "stars": 50
+        }
+      ]
+    },
     {
       "date": "2026-12-20",
       "items": [
@@ -422,31 +447,6 @@
         {
           "name": "Justin-sky/experience-engine-skill",
           "stars": 46
-        }
-      ]
-    },
-    {
-      "date": "2026-12-07",
-      "items": [
-        {
-          "name": "HKUDS/Game-Anything",
-          "stars": 569
-        },
-        {
-          "name": "nazribenla/jastxmarket",
-          "stars": 219
-        },
-        {
-          "name": "agnogad/ohmyrust",
-          "stars": 166
-        },
-        {
-          "name": "DrCintas/quantum-safe",
-          "stars": 154
-        },
-        {
-          "name": "sakuraoxo-clio/weiyu-vibevideo-skills",
-          "stars": 136
         }
       ]
     }
