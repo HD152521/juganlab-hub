@@ -2,7 +2,7 @@
   "certnote": {
     "url": "https://cert.juganlab.com/",
     "key": "https://cert.juganlab.com/",
-    "date": "2026-12-14",
+    "date": "2026-12-21",
     "result": "pass",
     "items": [
       "작품 주소 형식 확인(https, 단축·IP·직접 다운로드 아님)",
@@ -14,7 +14,7 @@
   "payment-tracker": {
     "url": "",
     "key": "|https://github.com/HD152521/record-payment",
-    "date": "2026-12-14",
+    "date": "2026-12-21",
     "result": "warn",
     "items": [
       "소스 보기 (GitHub) 형식 확인(https, 단축·IP·직접 다운로드 아님)",
@@ -30,35 +30,35 @@
   "menu-roulette": {
     "url": "",
     "key": "",
-    "date": "2026-12-12",
+    "date": "2026-12-21",
     "result": "pass",
     "items": []
   },
   "nbbang": {
     "url": "",
     "key": "",
-    "date": "2026-12-12",
+    "date": "2026-12-21",
     "result": "pass",
     "items": []
   },
   "salary-ticker": {
     "url": "",
     "key": "",
-    "date": "2026-12-12",
+    "date": "2026-12-21",
     "result": "pass",
     "items": []
   },
   "focus-room": {
     "url": "",
     "key": "",
-    "date": "2026-12-12",
+    "date": "2026-12-21",
     "result": "pass",
     "items": []
   },
   "year-recap": {
     "url": "",
     "key": "",
-    "date": "2026-12-12",
+    "date": "2026-12-21",
     "result": "pass",
     "items": []
   },
