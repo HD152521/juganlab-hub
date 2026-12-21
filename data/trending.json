@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T19:17:08.273Z",
+  "updatedAt": "2026-12-21T22:34:12.765Z",
   "topics": [
     "agent-skills",
     "claude-skills",
@@ -55,51 +55,76 @@
     ]
   },
   "daily": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "items": [
       {
-        "name": "Sudhendra/pretrain-index",
-        "url": "https://github.com/Sudhendra/pretrain-index",
-        "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
-        "stars": 539,
+        "name": "Hajimi0721owo/HachiMic",
+        "url": "https://github.com/Hajimi0721owo/HachiMic",
+        "description": "哈基麦 HachiMic · 面向 AI Agent 的本地声音工作室：音色复刻、逐句配音与实时语音对话（Mac MLX / Win CUDA）| Give your AI a voice",
+        "stars": 154,
+        "language": "Python",
+        "created": "2026-12-20"
+      },
+      {
+        "name": "Motionsites-AI/walk-in-skill",
+        "url": "https://github.com/Motionsites-AI/walk-in-skill",
+        "description": "Walk-In Skill: make your AI agent build websites people walk into. A free skill for Claude Code, Codex and Cursor, plus six open-source walk-in sites with their build prompts. By MotionSites.",
+        "stars": 74,
+        "language": "",
+        "created": "2026-12-21"
+      },
+      {
+        "name": "woody20100715-collab/agentHub",
+        "url": "https://github.com/woody20100715-collab/agentHub",
+        "description": "Windows · Coordinate local AI clients · 本地 AI 客户端协作中枢 · 本機 AI 用戶端協作中心 · ローカル AI クライアントの連携 · 로컬 AI 클라이언트 협업 · QQ 群 1132226438",
+        "stars": 70,
+        "language": "C#",
+        "created": "2026-12-20"
+      },
+      {
+        "name": "Daniel-Ve/cadenca",
+        "url": "https://github.com/Daniel-Ve/cadenca",
+        "description": "Cadenca: project workspace for teams and AI agents (MCP engine, console, built-in Claude assistant)",
+        "stars": 52,
         "language": "TypeScript",
-        "created": "2026-12-19"
+        "created": "2026-12-21"
       },
       {
-        "name": "ShuaixinHuang/sculta-rattle",
-        "url": "https://github.com/ShuaixinHuang/sculta-rattle",
-        "description": "Sculta is an open-source 3D modeling engine built with Rattle. AI assistants use MCP to design parametric parts, edit models, and check mechanical assemblies for interference.",
-        "stars": 134,
-        "language": "Python",
-        "created": "2026-12-19"
-      },
-      {
-        "name": "vreauestimare/vreauestimare-mcp",
-        "url": "https://github.com/vreauestimare/vreauestimare-mcp",
-        "description": "VreauEstimare pentru firme: an open-source MCP server that lets an AI assistant find a Romanian business's page on VreauEstimare.ro and claim it, or sign up a new business, for a person at that busine",
-        "stars": 72,
+        "name": "GenesysBrainLLD/brain_core",
+        "url": "https://github.com/GenesysBrainLLD/brain_core",
+        "description": "Private memory infrastructure for AI agents and applications. Share knowledge across agents with fine-grained access control, traceable sources, and built-in data masking.",
+        "stars": 51,
         "language": "TypeScript",
-        "created": "2026-12-19"
-      },
-      {
-        "name": "stvlynn/build-live2d",
-        "url": "https://github.com/stvlynn/build-live2d",
-        "description": "Live2D production skill for AI agents, from character turnarounds to Cubism rigging and frame-by-frame VTube Studio review.",
-        "stars": 56,
-        "language": "Python",
-        "created": "2026-12-19"
-      },
-      {
-        "name": "Naton1/printer",
-        "url": "https://github.com/Naton1/printer",
-        "description": "Self-hosted runtime for long-lived, autonomous LLM trading agents, each with its own memory, risk limits, and position book, plus background monitoring and reviews. Records every agent run, tool call,",
-        "stars": 50,
-        "language": "Python",
-        "created": "2026-12-19"
+        "created": "2026-12-21"
       }
     ]
   },
   "history": [
+    {
+      "date": "2026-12-22",
+      "items": [
+        {
+          "name": "Hajimi0721owo/HachiMic",
+          "stars": 154
+        },
+        {
+          "name": "Motionsites-AI/walk-in-skill",
+          "stars": 74
+        },
+        {
+          "name": "woody20100715-collab/agentHub",
+          "stars": 70
+        },
+        {
+          "name": "Daniel-Ve/cadenca",
+          "stars": 52
+        },
+        {
+          "name": "GenesysBrainLLD/brain_core",
+          "stars": 51
+        }
+      ]
+    },
     {
       "date": "2026-12-21",
       "items": [
@@ -422,31 +447,6 @@
         {
           "name": "OsamaQwa/lames-agentos",
           "stars": 11
-        }
-      ]
-    },
-    {
-      "date": "2026-12-08",
-      "items": [
-        {
-          "name": "liebridunin1973/meshmuse",
-          "stars": 495
-        },
-        {
-          "name": "chengqing198-lang/paper-ai-detector",
-          "stars": 162
-        },
-        {
-          "name": "machina-exm/machinas-ugc-studio",
-          "stars": 98
-        },
-        {
-          "name": "vittoriocompagno/antigravity-kit",
-          "stars": 61
-        },
-        {
-          "name": "Justin-sky/experience-engine-skill",
-          "stars": 46
         }
       ]
     }
