@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T22:34:12.765Z",
+  "updatedAt": "2026-12-22T20:49:42.469Z",
   "topics": [
     "agent-skills",
     "claude-skills",
@@ -55,38 +55,22 @@
     ]
   },
   "daily": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "items": [
-      {
-        "name": "Hajimi0721owo/HachiMic",
-        "url": "https://github.com/Hajimi0721owo/HachiMic",
-        "description": "哈基麦 HachiMic · 面向 AI Agent 的本地声音工作室：音色复刻、逐句配音与实时语音对话（Mac MLX / Win CUDA）| Give your AI a voice",
-        "stars": 154,
-        "language": "Python",
-        "created": "2026-12-20"
-      },
       {
         "name": "Motionsites-AI/walk-in-skill",
         "url": "https://github.com/Motionsites-AI/walk-in-skill",
         "description": "Walk-In Skill: make your AI agent build websites people walk into. A free skill for Claude Code, Codex and Cursor, plus six open-source walk-in sites with their build prompts. By MotionSites.",
-        "stars": 74,
+        "stars": 174,
         "language": "",
         "created": "2026-12-21"
       },
       {
-        "name": "woody20100715-collab/agentHub",
-        "url": "https://github.com/woody20100715-collab/agentHub",
-        "description": "Windows · Coordinate local AI clients · 本地 AI 客户端协作中枢 · 本機 AI 用戶端協作中心 · ローカル AI クライアントの連携 · 로컬 AI 클라이언트 협업 · QQ 群 1132226438",
-        "stars": 70,
-        "language": "C#",
-        "created": "2026-12-20"
-      },
-      {
-        "name": "Daniel-Ve/cadenca",
-        "url": "https://github.com/Daniel-Ve/cadenca",
-        "description": "Cadenca: project workspace for teams and AI agents (MCP engine, console, built-in Claude assistant)",
-        "stars": 52,
-        "language": "TypeScript",
+        "name": "TKY-27/gemini-web-bridge",
+        "url": "https://github.com/TKY-27/gemini-web-bridge",
+        "description": "Use Gemini Web in Codex CLI, OpenCode, Pi, DeepSeek Harness, and Hermes through a local OpenAI-compatible gateway.",
+        "stars": 99,
+        "language": "JavaScript",
         "created": "2026-12-21"
       },
       {
@@ -96,10 +80,51 @@
         "stars": 51,
         "language": "TypeScript",
         "created": "2026-12-21"
+      },
+      {
+        "name": "Daniel-Ve/53-mcp",
+        "url": "https://github.com/Daniel-Ve/53-mcp",
+        "description": "Cadenca: project workspace for teams and AI agents (MCP engine, console, built-in Claude assistant)",
+        "stars": 51,
+        "language": "TypeScript",
+        "created": "2026-12-21"
+      },
+      {
+        "name": "youpi0214/local-llm-lab",
+        "url": "https://github.com/youpi0214/local-llm-lab",
+        "description": "An agent-guided toolkit for building, deploying, benchmarking, and maintaining your own local-first AI infrastructure. From hardware discovery to hybrid coding orchestration.",
+        "stars": 39,
+        "language": "Python",
+        "created": "2026-12-21"
       }
     ]
   },
   "history": [
+    {
+      "date": "2026-12-23",
+      "items": [
+        {
+          "name": "Motionsites-AI/walk-in-skill",
+          "stars": 174
+        },
+        {
+          "name": "TKY-27/gemini-web-bridge",
+          "stars": 99
+        },
+        {
+          "name": "GenesysBrainLLD/brain_core",
+          "stars": 51
+        },
+        {
+          "name": "Daniel-Ve/53-mcp",
+          "stars": 51
+        },
+        {
+          "name": "youpi0214/local-llm-lab",
+          "stars": 39
+        }
+      ]
+    },
     {
       "date": "2026-12-22",
       "items": [
@@ -422,31 +447,6 @@
         {
           "name": "PatrolNinjaVelocity/AI-SDK-App-Toolkit",
           "stars": 116
-        }
-      ]
-    },
-    {
-      "date": "2026-12-09",
-      "items": [
-        {
-          "name": "erkamyaman/sleepytoken",
-          "stars": 216
-        },
-        {
-          "name": "browser-use/ui-harness",
-          "stars": 42
-        },
-        {
-          "name": "LF3551/awesome-agent-identity",
-          "stars": 35
-        },
-        {
-          "name": "loootai/looot",
-          "stars": 20
-        },
-        {
-          "name": "OsamaQwa/lames-agentos",
-          "stars": 11
         }
       ]
     }
