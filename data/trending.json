@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T20:37:53.250Z",
+  "updatedAt": "2026-12-24T20:36:52.243Z",
   "topics": [
     "agent-skills",
     "claude-skills",
@@ -55,51 +55,76 @@
     ]
   },
   "daily": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "items": [
       {
-        "name": "nyosegawa/muse-talk",
-        "url": "https://github.com/nyosegawa/muse-talk",
-        "description": "Muse に頼むだけで、自分のキャラクターと声で話せるスペースができます / Ask Muse, and get a space to talk with a character of your own (English, 日本語, 简体中文, 한국어, Español)",
-        "stars": 198,
-        "language": "TypeScript",
-        "created": "2026-12-22"
+        "name": "adaptyteam/paywall-expert",
+        "url": "https://github.com/adaptyteam/paywall-expert",
+        "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+        "stars": 1037,
+        "language": "Python",
+        "created": "2026-12-24"
       },
       {
-        "name": "charles-grove/grove",
-        "url": "https://github.com/charles-grove/grove",
-        "description": "Everyday AI tools that learn from corrections, with receipts sealed on Robinhood Chain.",
-        "stars": 110,
+        "name": "danielwh2/native-kit",
+        "url": "https://github.com/danielwh2/native-kit",
+        "description": "Zero-distraction native macOS background browser-use, embedded WebKit, and Apple Silicon hardware media SDK built in Blood.",
+        "stars": 197,
+        "language": "Rust",
+        "created": "2026-12-23"
+      },
+      {
+        "name": "hawerjamon/gpt-pojia",
+        "url": "https://github.com/hawerjamon/gpt-pojia",
+        "description": "GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。",
+        "stars": 186,
+        "language": "Python",
+        "created": "2026-12-23"
+      },
+      {
+        "name": "atharvamhaske/viral-hook-launch",
+        "url": "https://github.com/atharvamhaske/viral-hook-launch",
+        "description": "Agent skill: one website link in, a 7 second viral-style launch video out. Reads your logo, colour, fonts and screenshots, renders with Remotion.",
+        "stars": 165,
         "language": "TypeScript",
         "created": "2026-12-23"
       },
       {
-        "name": "aktor-lab/weight-xray",
-        "url": "https://github.com/aktor-lab/weight-xray",
-        "description": "Find and safely delete dead neurons in open-weight LLMs without downloading full shards (MIT, Aktor Lab)",
-        "stars": 91,
-        "language": "Python",
-        "created": "2026-12-22"
-      },
-      {
-        "name": "thallisribeiro/garimpo-de-ofertas",
-        "url": "https://github.com/thallisribeiro/garimpo-de-ofertas",
-        "description": "Acha o que já está vendendo na Biblioteca de Anúncios da Meta, dá nota pelo que você procura e monta a sua página e os seus anúncios. Roda no seu computador, sem conta e sem chave de IA.",
-        "stars": 85,
+        "name": "aimrdy/dotta-experiments",
+        "url": "https://github.com/aimrdy/dotta-experiments",
+        "description": "A Claude Code skill for hi-bit style: real 3D objects drawn as crisp pixel art. Comes with a katana, a pistol that comes apart and an F-35. WebGPU + Three.js.",
+        "stars": 144,
         "language": "JavaScript",
-        "created": "2026-12-22"
-      },
-      {
-        "name": "Mukicheung/SymHost",
-        "url": "https://github.com/Mukicheung/SymHost",
-        "description": "个人 AI 原生交互、长期记忆检索与全平台 Token 账单开源套件（AI 小镇 iOS 26 + AGY 三栏网页工作台 + 留白 SQLite FTS5 记忆库 + 多源算力账单）",
-        "stars": 83,
-        "language": "Swift",
-        "created": "2026-12-22"
+        "created": "2026-12-24"
       }
     ]
   },
   "history": [
+    {
+      "date": "2026-12-25",
+      "items": [
+        {
+          "name": "adaptyteam/paywall-expert",
+          "stars": 1037
+        },
+        {
+          "name": "danielwh2/native-kit",
+          "stars": 197
+        },
+        {
+          "name": "hawerjamon/gpt-pojia",
+          "stars": 186
+        },
+        {
+          "name": "atharvamhaske/viral-hook-launch",
+          "stars": 165
+        },
+        {
+          "name": "aimrdy/dotta-experiments",
+          "stars": 144
+        }
+      ]
+    },
     {
       "date": "2026-12-24",
       "items": [
@@ -422,31 +447,6 @@
         {
           "name": "victorcuscahua1974-afk/coregold-usdt-vcc-google-gemini-agent-for-business-workspace-billing-guide",
           "stars": 21
-        }
-      ]
-    },
-    {
-      "date": "2026-12-11",
-      "items": [
-        {
-          "name": "Jonnyhlkw/muse-xkit",
-          "stars": 100
-        },
-        {
-          "name": "Pluviobyte/claudeasy",
-          "stars": 45
-        },
-        {
-          "name": "Carm1ne6/rip-usage-limits",
-          "stars": 38
-        },
-        {
-          "name": "springwall/mini-game-video-skill",
-          "stars": 32
-        },
-        {
-          "name": "future-agi/omega",
-          "stars": 32
         }
       ]
     }
