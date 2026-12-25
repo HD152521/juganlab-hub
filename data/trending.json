@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T20:36:52.243Z",
+  "updatedAt": "2026-12-25T20:31:21.577Z",
   "topics": [
     "agent-skills",
     "claude-skills",
@@ -55,51 +55,76 @@
     ]
   },
   "daily": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "items": [
       {
         "name": "adaptyteam/paywall-expert",
         "url": "https://github.com/adaptyteam/paywall-expert",
         "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
-        "stars": 1037,
+        "stars": 1195,
         "language": "Python",
         "created": "2026-12-24"
       },
       {
-        "name": "danielwh2/native-kit",
-        "url": "https://github.com/danielwh2/native-kit",
-        "description": "Zero-distraction native macOS background browser-use, embedded WebKit, and Apple Silicon hardware media SDK built in Blood.",
-        "stars": 197,
-        "language": "Rust",
-        "created": "2026-12-23"
-      },
-      {
-        "name": "hawerjamon/gpt-pojia",
-        "url": "https://github.com/hawerjamon/gpt-pojia",
-        "description": "GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。",
-        "stars": 186,
+        "name": "Abomination81/magic-scraper",
+        "url": "https://github.com/Abomination81/magic-scraper",
+        "description": "A local Python web scraper for your terminal or AI assistant. Extract JSON and CSV from websites, APIs and documents, trace product fields and resume interrupted collections.",
+        "stars": 450,
         "language": "Python",
-        "created": "2026-12-23"
-      },
-      {
-        "name": "atharvamhaske/viral-hook-launch",
-        "url": "https://github.com/atharvamhaske/viral-hook-launch",
-        "description": "Agent skill: one website link in, a 7 second viral-style launch video out. Reads your logo, colour, fonts and screenshots, renders with Remotion.",
-        "stars": 165,
-        "language": "TypeScript",
-        "created": "2026-12-23"
+        "created": "2026-12-24"
       },
       {
         "name": "aimrdy/dotta-experiments",
         "url": "https://github.com/aimrdy/dotta-experiments",
         "description": "A Claude Code skill for hi-bit style: real 3D objects drawn as crisp pixel art. Comes with a katana, a pistol that comes apart and an F-35. WebGPU + Three.js.",
-        "stars": 144,
+        "stars": 297,
         "language": "JavaScript",
+        "created": "2026-12-24"
+      },
+      {
+        "name": "AgentlyLabs/OpenFactory",
+        "url": "https://github.com/AgentlyLabs/OpenFactory",
+        "description": "The open standard for AI factories: six building blocks for work that agents do and people decide on. Starts with software: sets up your software factory, tests it and shows how it runs.",
+        "stars": 130,
+        "language": "JavaScript",
+        "created": "2026-12-24"
+      },
+      {
+        "name": "Barrierpacut/vibe-audit",
+        "url": "https://github.com/Barrierpacut/vibe-audit",
+        "description": "Local-first AI code security scanner for vibe coding. Catch missing auth middleware, IDOR, hardcoded secrets, and logic bugs shipped by Claude Code, Cursor & Codex. Single binary, zero Docker, SQLite ",
+        "stars": 101,
+        "language": "Shell",
         "created": "2026-12-24"
       }
     ]
   },
   "history": [
+    {
+      "date": "2026-12-26",
+      "items": [
+        {
+          "name": "adaptyteam/paywall-expert",
+          "stars": 1195
+        },
+        {
+          "name": "Abomination81/magic-scraper",
+          "stars": 450
+        },
+        {
+          "name": "aimrdy/dotta-experiments",
+          "stars": 297
+        },
+        {
+          "name": "AgentlyLabs/OpenFactory",
+          "stars": 130
+        },
+        {
+          "name": "Barrierpacut/vibe-audit",
+          "stars": 101
+        }
+      ]
+    },
     {
       "date": "2026-12-25",
       "items": [
@@ -422,31 +447,6 @@
         {
           "name": "RitOnchain/awesome-gpt-6.3-astra-trading",
           "stars": 32
-        }
-      ]
-    },
-    {
-      "date": "2026-12-12",
-      "items": [
-        {
-          "name": "SaschaHeyer/model-bunker",
-          "stars": 49
-        },
-        {
-          "name": "hejingzhouai/geminidock",
-          "stars": 46
-        },
-        {
-          "name": "Intelfy-Co/virality-skills",
-          "stars": 36
-        },
-        {
-          "name": "blsssdsavip/ai-trading-desk",
-          "stars": 25
-        },
-        {
-          "name": "victorcuscahua1974-afk/coregold-usdt-vcc-google-gemini-agent-for-business-workspace-billing-guide",
-          "stars": 21
         }
       ]
     }
