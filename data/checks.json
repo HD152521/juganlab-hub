@@ -28,45 +28,87 @@
     ]
   },
   "menu-roulette": {
-    "url": "",
-    "key": "",
-    "date": "2026-12-21",
+    "url": "https://lunch-gacha.pages.dev/",
+    "key": "https://lunch-gacha.pages.dev/|https://github.com/HD152521/lunch-gacha",
+    "date": "2026-12-26",
     "result": "pass",
-    "items": []
+    "items": [
+      "작품 주소 형식 확인(https, 단축·IP·직접 다운로드 아님)",
+      "소스 보기 (GitHub) 형식 확인(https, 단축·IP·직접 다운로드 아님)",
+      "작품 주소 접속 확인(HTTP 200)",
+      "소스 보기 (GitHub) 접속 확인(HTTP 200)",
+      "Google Safe Browsing 검사는 건너뜀(키 없음)",
+      "VirusTotal 검사는 건너뜀(키 없음)"
+    ]
   },
   "nbbang": {
-    "url": "",
-    "key": "",
-    "date": "2026-12-21",
+    "url": "https://dutchpay-bot.pages.dev/",
+    "key": "https://dutchpay-bot.pages.dev/|https://github.com/HD152521/dutchpay-bot",
+    "date": "2026-12-26",
     "result": "pass",
-    "items": []
+    "items": [
+      "작품 주소 형식 확인(https, 단축·IP·직접 다운로드 아님)",
+      "소스 보기 (GitHub) 형식 확인(https, 단축·IP·직접 다운로드 아님)",
+      "작품 주소 접속 확인(HTTP 200)",
+      "소스 보기 (GitHub) 접속 확인(HTTP 200)",
+      "Google Safe Browsing 검사는 건너뜀(키 없음)",
+      "VirusTotal 검사는 건너뜀(키 없음)"
+    ]
   },
   "salary-ticker": {
-    "url": "",
-    "key": "",
-    "date": "2026-12-21",
+    "url": "https://kaching-5lt.pages.dev/",
+    "key": "https://kaching-5lt.pages.dev/|https://github.com/HD152521/kaching",
+    "date": "2026-12-26",
     "result": "pass",
-    "items": []
+    "items": [
+      "작품 주소 형식 확인(https, 단축·IP·직접 다운로드 아님)",
+      "소스 보기 (GitHub) 형식 확인(https, 단축·IP·직접 다운로드 아님)",
+      "작품 주소 접속 확인(HTTP 200)",
+      "소스 보기 (GitHub) 접속 확인(HTTP 200)",
+      "Google Safe Browsing 검사는 건너뜀(키 없음)",
+      "VirusTotal 검사는 건너뜀(키 없음)"
+    ]
   },
   "focus-room": {
-    "url": "",
-    "key": "",
-    "date": "2026-12-21",
+    "url": "https://studycafe-99s.pages.dev/",
+    "key": "https://studycafe-99s.pages.dev/|https://github.com/HD152521/studycafe",
+    "date": "2026-12-26",
     "result": "pass",
-    "items": []
+    "items": [
+      "작품 주소 형식 확인(https, 단축·IP·직접 다운로드 아님)",
+      "소스 보기 (GitHub) 형식 확인(https, 단축·IP·직접 다운로드 아님)",
+      "작품 주소 접속 확인(HTTP 200)",
+      "소스 보기 (GitHub) 접속 확인(HTTP 200)",
+      "Google Safe Browsing 검사는 건너뜀(키 없음)",
+      "VirusTotal 검사는 건너뜀(키 없음)"
+    ]
   },
   "year-recap": {
-    "url": "",
-    "key": "",
-    "date": "2026-12-21",
+    "url": "https://review-card-6dv.pages.dev/",
+    "key": "https://review-card-6dv.pages.dev/|https://github.com/HD152521/review_card",
+    "date": "2026-12-26",
     "result": "pass",
-    "items": []
+    "items": [
+      "작품 주소 형식 확인(https, 단축·IP·직접 다운로드 아님)",
+      "소스 보기 (GitHub) 형식 확인(https, 단축·IP·직접 다운로드 아님)",
+      "작품 주소 접속 확인(HTTP 200)",
+      "소스 보기 (GitHub) 접속 확인(HTTP 200)",
+      "Google Safe Browsing 검사는 건너뜀(키 없음)",
+      "VirusTotal 검사는 건너뜀(키 없음)"
+    ]
   },
   "glow-up": {
-    "url": "",
-    "key": "",
-    "date": "2026-12-15",
+    "url": "https://glow-up-858.pages.dev/",
+    "key": "https://glow-up-858.pages.dev/|https://github.com/HD152521/glow-up",
+    "date": "2026-12-26",
     "result": "pass",
-    "items": []
+    "items": [
+      "작품 주소 형식 확인(https, 단축·IP·직접 다운로드 아님)",
+      "소스 보기 (GitHub) 형식 확인(https, 단축·IP·직접 다운로드 아님)",
+      "작품 주소 접속 확인(HTTP 200)",
+      "소스 보기 (GitHub) 접속 확인(HTTP 200)",
+      "Google Safe Browsing 검사는 건너뜀(키 없음)",
+      "VirusTotal 검사는 건너뜀(키 없음)"
+    ]
   }
 }
