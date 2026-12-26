@@ -192,7 +192,7 @@
       "룰렛",
       "결정 장애"
     ],
-    "summary": "식사 시간·인원·예산·원하는 느낌만 고르면 118가지 메뉴 중에서 지금 상황에 맞는 한 끼를 슬롯머신 룰렛으로 뽑아 주는 웹 서비스입니다.",
+    "summary": "식사 시간·인원·예산·원하는 느낌만 고르면 271가지 메뉴 중에서 지금 상황에 맞는 한 끼를 슬롯머신 룰렛으로 뽑아 주는 웹 서비스입니다.",
     "features": [
       {
         "title": "상황 필터",
@@ -230,7 +230,7 @@
       "별로면 '이건 별로'로 빼고 다시 뽑거나 찜해 둡니다."
     ],
     "name_en": "What to Eat",
-    "summary_en": "Pick the meal time, party size, budget and mood, and a slot-machine roulette chooses one dish out of 118 that fits the moment. Everything stays in your browser.",
+    "summary_en": "Pick the meal time, party size, budget and mood, and a slot-machine roulette chooses one dish out of 271 that fits the moment. Everything stays in your browser.",
     "url": "https://lunch-gacha.pages.dev/",
     "icon": "/img/menu-roulette/icon.webp",
     "thumbnail": "/img/menu-roulette/thumb.webp",
@@ -266,7 +266,8 @@
       "정산",
       "더치페이",
       "모임",
-      "송금"
+      "송금",
+      "술값"
     ],
     "summary": "모임에서 누가 얼마를 냈는지만 입력하면 송금 횟수가 가장 적은 정산 방법을 계산해 주는 웹 서비스입니다. 가입 없이 브라우저에서만 동작합니다.",
     "features": [
@@ -277,6 +278,10 @@
       {
         "title": "지출 입력",
         "desc": "항목 추천, 쉼표가 붙는 금액 입력과 +1천·+1만 버튼, 낸 사람과 참여한 사람(술 안 마신 사람 빼기 등)을 고릅니다."
+      },
+      {
+        "title": "술값 따로 나누기",
+        "desc": "한 번 결제에 술값이 섞여 있으면 술값만 적어 두세요. 술값은 마신 사람끼리, 나머지는 모두가 나눕니다."
       },
       {
         "title": "나누는 방식 두 가지",
@@ -316,16 +321,20 @@
     "thumbnail": "/img/nbbang/thumb.webp",
     "screenshots": [
       {
-        "src": "/img/nbbang/start.webp",
-        "caption": "회원가입 없이 바로 새 정산 시작"
+        "src": "/img/nbbang/expenses.webp",
+        "caption": "함께한 사람과 지출 내역, 술값이 섞인 지출 표시"
       },
       {
-        "src": "/img/nbbang/expenses.webp",
-        "caption": "함께한 사람과 지출 내역 입력"
+        "src": "/img/nbbang/alcohol.webp",
+        "caption": "술값만 따로 적으면 마신 사람끼리 나누기"
       },
       {
         "src": "/img/nbbang/result.webp",
-        "caption": "송금 횟수가 가장 적은 정산 결과와 카톡 문구 복사"
+        "caption": "사람별 낼 돈과 술값 포함 여부"
+      },
+      {
+        "src": "/img/nbbang/start.webp",
+        "caption": "회원가입 없이 바로 새 정산 시작"
       }
     ],
     "links": [
@@ -364,7 +373,7 @@
       },
       {
         "title": "근무 상태별 화면",
-        "desc": "출근 전, 근무 중, 점심, 퇴근 후, 쉬는 날, 자정을 넘기는 야간 근무까지 따로 보여 줍니다."
+        "desc": "근무 중과 퇴근 후에는 오늘 번 돈을, 출근 전과 쉬는 날에는 이번 주 번 돈을 크게 보여 주고 다음 출근까지 남은 시간을 셉니다. 점심, 자정을 넘기는 야간 근무도 따로 다룹니다."
       },
       {
         "title": "야근 모드",
@@ -396,16 +405,20 @@
     "thumbnail": "/img/salary-ticker/thumb.webp",
     "screenshots": [
       {
+        "src": "/img/salary-ticker/ticker.webp",
+        "caption": "근무 중: 오늘 번 돈이 초 단위로 올라가요"
+      },
+      {
+        "src": "/img/salary-ticker/before.webp",
+        "caption": "출근 전: 이번 주 번 돈과 출근까지 남은 시간"
+      },
+      {
+        "src": "/img/salary-ticker/dayoff.webp",
+        "caption": "쉬는 날: 이번 주 번 돈과 다음 출근까지"
+      },
+      {
         "src": "/img/salary-ticker/setup.webp",
         "caption": "3단계 설정: 연봉·월급·시급 중 하나만 입력"
-      },
-      {
-        "src": "/img/salary-ticker/ticker.webp",
-        "caption": "이번 달 번 돈이 초 단위로 올라가는 티커"
-      },
-      {
-        "src": "/img/salary-ticker/detail.webp",
-        "caption": "퇴근까지 남은 시간, 번 돈을 치킨·커피로 환산"
       }
     ],
     "links": [
