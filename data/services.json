@@ -134,8 +134,7 @@
     "id": "menu-roulette",
     "name": "오늘 뭐 먹지",
     "type": "web",
-    "status": "building",
-    "statusLabel": "배포 준비",
+    "status": "live",
     "since": "2026-12-11",
     "category": "life",
     "tags": [
@@ -182,14 +181,36 @@
       "별로면 '이건 별로'로 빼고 다시 뽑거나 찜해 둡니다."
     ],
     "name_en": "What to Eat",
-    "summary_en": "Pick the meal time, party size, budget and mood, and a slot-machine roulette chooses one dish out of 118 that fits the moment. Everything stays in your browser."
+    "summary_en": "Pick the meal time, party size, budget and mood, and a slot-machine roulette chooses one dish out of 118 that fits the moment. Everything stays in your browser.",
+    "url": "https://lunch-gacha.pages.dev/",
+    "icon": "/img/menu-roulette/icon.webp",
+    "thumbnail": "/img/menu-roulette/thumb.webp",
+    "screenshots": [
+      {
+        "src": "/img/menu-roulette/home.webp",
+        "caption": "첫 화면: 버튼 한 번이면 지금 시간대에 맞는 메뉴를 뽑아요"
+      },
+      {
+        "src": "/img/menu-roulette/result.webp",
+        "caption": "뽑힌 메뉴와 한 줄 평, 다시 뽑기·찜·맛집 검색"
+      },
+      {
+        "src": "/img/menu-roulette/filters.webp",
+        "caption": "식사 시간·인원·예산·느낌으로 후보 좁히기"
+      }
+    ],
+    "links": [
+      {
+        "label": "소스 보기 (GitHub)",
+        "url": "https://github.com/HD152521/lunch-gacha"
+      }
+    ]
   },
   {
     "id": "nbbang",
     "name": "N빵 정산기",
     "type": "web",
-    "status": "building",
-    "statusLabel": "배포 준비",
+    "status": "live",
     "since": "2026-12-11",
     "category": "finance",
     "tags": [
@@ -240,14 +261,36 @@
       "정산 문구나 공유 링크를 복사해 단톡방에 보내고, 보낸 송금은 체크합니다."
     ],
     "name_en": "N-bbang Splitter",
-    "summary_en": "Enter who paid for what at a group outing and it works out the settlement with the fewest transfers. Exact to the won, no sign-up, stored only in your browser."
+    "summary_en": "Enter who paid for what at a group outing and it works out the settlement with the fewest transfers. Exact to the won, no sign-up, stored only in your browser.",
+    "url": "https://dutchpay-bot.pages.dev/",
+    "icon": "/img/nbbang/icon.webp",
+    "thumbnail": "/img/nbbang/thumb.webp",
+    "screenshots": [
+      {
+        "src": "/img/nbbang/start.webp",
+        "caption": "회원가입 없이 바로 새 정산 시작"
+      },
+      {
+        "src": "/img/nbbang/expenses.webp",
+        "caption": "함께한 사람과 지출 내역 입력"
+      },
+      {
+        "src": "/img/nbbang/result.webp",
+        "caption": "송금 횟수가 가장 적은 정산 결과와 카톡 문구 복사"
+      }
+    ],
+    "links": [
+      {
+        "label": "소스 보기 (GitHub)",
+        "url": "https://github.com/HD152521/dutchpay-bot"
+      }
+    ]
   },
   {
     "id": "salary-ticker",
     "name": "월급 티커",
     "type": "web",
-    "status": "building",
-    "statusLabel": "배포 준비",
+    "status": "live",
     "since": "2026-12-11",
     "category": "finance",
     "tags": [
@@ -298,14 +341,36 @@
       "숫자를 가리고 싶으면 H 키로 숨기고, 퇴근 후엔 오늘의 수고 카드를 저장합니다."
     ],
     "name_en": "Salary Ticker",
-    "summary_en": "Enter your annual, monthly or hourly pay and watch today's earnings tick up by the second during work hours, with a countdown to clock-out and to payday."
+    "summary_en": "Enter your annual, monthly or hourly pay and watch today's earnings tick up by the second during work hours, with a countdown to clock-out and to payday.",
+    "url": "https://kaching-5lt.pages.dev/",
+    "icon": "/img/salary-ticker/icon.webp",
+    "thumbnail": "/img/salary-ticker/thumb.webp",
+    "screenshots": [
+      {
+        "src": "/img/salary-ticker/setup.webp",
+        "caption": "3단계 설정: 연봉·월급·시급 중 하나만 입력"
+      },
+      {
+        "src": "/img/salary-ticker/ticker.webp",
+        "caption": "이번 달 번 돈이 초 단위로 올라가는 티커"
+      },
+      {
+        "src": "/img/salary-ticker/detail.webp",
+        "caption": "퇴근까지 남은 시간, 번 돈을 치킨·커피로 환산"
+      }
+    ],
+    "links": [
+      {
+        "label": "소스 보기 (GitHub)",
+        "url": "https://github.com/HD152521/kaching"
+      }
+    ]
   },
   {
     "id": "focus-room",
     "name": "집중의 방",
     "type": "web",
-    "status": "building",
-    "statusLabel": "배포 준비",
+    "status": "live",
     "since": "2026-12-11",
     "category": "productivity",
     "tags": [
@@ -356,14 +421,36 @@
       "방해받기 싫으면 F 키로 집중 모드를 켭니다."
     ],
     "name_en": "Focus Room",
-    "summary_en": "A Pomodoro focus timer that generates rain, cafe, ocean, campfire and wind sounds live in the browser. No audio files, no sign-up."
+    "summary_en": "A Pomodoro focus timer that generates rain, cafe, ocean, campfire and wind sounds live in the browser. No audio files, no sign-up.",
+    "url": "https://studycafe-99s.pages.dev/",
+    "icon": "/img/focus-room/icon.webp",
+    "thumbnail": "/img/focus-room/thumb.webp",
+    "screenshots": [
+      {
+        "src": "/img/focus-room/timer.webp",
+        "caption": "25분 집중 · 5분 휴식 뽀모도로 타이머"
+      },
+      {
+        "src": "/img/focus-room/running.webp",
+        "caption": "집중 중인 화면"
+      },
+      {
+        "src": "/img/focus-room/sounds.webp",
+        "caption": "빗소리·카페·모닥불을 섞는 배경 소리"
+      }
+    ],
+    "links": [
+      {
+        "label": "소스 보기 (GitHub)",
+        "url": "https://github.com/HD152521/studycafe"
+      }
+    ]
   },
   {
     "id": "year-recap",
     "name": "2026 연말 결산 카드",
     "type": "web",
-    "status": "building",
-    "statusLabel": "배포 준비",
+    "status": "live",
     "since": "2026-12-11",
     "category": "creative",
     "tags": [
@@ -374,6 +461,14 @@
     ],
     "summary": "11개의 질문에 답하면 내 2026년이 스토리 슬라이드로 펼쳐지고, 인스타 스토리·피드에 바로 올릴 수 있는 연말 결산 카드(PNG)를 만들어 주는 웹 서비스입니다.",
     "screenshots": [
+      {
+        "src": "/img/year-recap/home.webp",
+        "caption": "첫 화면: 질문 11개로 만드는 연말 결산"
+      },
+      {
+        "src": "/img/year-recap/question.webp",
+        "caption": "한 화면에 질문 하나, 추천 단어로 빠르게 답하기"
+      },
       {
         "src": "/img/year-recap/card-winter.webp",
         "caption": "겨울밤 테마 스토리 카드 (9:16)"
@@ -428,14 +523,22 @@
       "카드를 저장하거나 공유해 인스타에 올립니다."
     ],
     "name_en": "2026 Year in Review Card",
-    "summary_en": "Answer 11 questions and your 2026 unfolds as story slides, then export a year-in-review card sized for Instagram stories or feed. Answers stay on your device."
+    "summary_en": "Answer 11 questions and your 2026 unfolds as story slides, then export a year-in-review card sized for Instagram stories or feed. Answers stay on your device.",
+    "url": "https://review-card-6dv.pages.dev/",
+    "icon": "/img/year-recap/icon.webp",
+    "thumbnail": "/img/year-recap/thumb.webp",
+    "links": [
+      {
+        "label": "소스 보기 (GitHub)",
+        "url": "https://github.com/HD152521/review_card"
+      }
+    ]
   },
   {
     "id": "glow-up",
     "name": "다시, 나",
     "type": "web",
-    "status": "building",
-    "statusLabel": "배포 준비",
+    "status": "live",
     "since": "2026-12-15",
     "category": "life",
     "tags": [
@@ -447,8 +550,12 @@
     "summary": "헤어진 다음 날부터 쓰는 회복 다이어리입니다. 하루 3개 작은 미션과 마음 날씨를 기록하고, 하고 싶은 말은 보내지 않는 편지로 날려 보내며 레벨을 올립니다.",
     "screenshots": [
       {
+        "src": "/img/glow-up/home.webp",
+        "caption": "첫 화면: 로그인 없이 이 기기에만 기록"
+      },
+      {
         "src": "/img/glow-up/today.webp",
-        "caption": "오늘 탭: 이별 D+N, 레벨, 오늘의 미션"
+        "caption": "오늘 탭: D+N, 레벨, 오늘의 미션 3개"
       },
       {
         "src": "/img/glow-up/mood.webp",
@@ -457,10 +564,6 @@
       {
         "src": "/img/glow-up/urge.webp",
         "caption": "연락하고 싶을 때 10분 같이 버티기"
-      },
-      {
-        "src": "/img/glow-up/card-sunset.webp",
-        "caption": "공유용 글로우업 카드 (노을)"
       }
     ],
     "features": [
@@ -504,6 +607,15 @@
       "연락하고 싶을 땐 연락하고 싶어 버튼을 눌러 10분만 버텨 봅니다."
     ],
     "name_en": "Again, Me",
-    "summary_en": "A recovery diary for the days after a breakup: three small missions a day, a mood log, unsent letters you release, and a 10-minute pause before texting your ex. Everything stays on your device."
+    "summary_en": "A recovery diary for the days after a breakup: three small missions a day, a mood log, unsent letters you release, and a 10-minute pause before texting your ex. Everything stays on your device.",
+    "url": "https://glow-up-858.pages.dev/",
+    "icon": "/img/glow-up/icon.webp",
+    "thumbnail": "/img/glow-up/thumb.webp",
+    "links": [
+      {
+        "label": "소스 보기 (GitHub)",
+        "url": "https://github.com/HD152521/glow-up"
+      }
+    ]
   }
 ]
