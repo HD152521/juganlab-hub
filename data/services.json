@@ -11,14 +11,19 @@
       "자격증",
       "학습",
       "모의고사",
-      "무료"
+      "무료",
+      "브라우저 실습"
     ],
-    "summary": "IT 자격증을 주차·일차 단위로 나눠 정리한 무료 학습 노트입니다. 매일 읽을 분량의 핵심 정리와 용어, 연습 문제를 제공하고, 실제 시험처럼 풀어 보는 모의고사로 실력을 확인할 수 있습니다.",
+    "summary": "AWS·쿠버네티스·리눅스마스터·SQLD·Claude 자격증을 주차·일차 단위로 나눠 정리한 무료 학습 노트입니다. 매일 읽을 분량과 연습 문제, 모의고사에 더해 설치 없이 브라우저에서 리눅스·SQL·AWS CLI·kubectl 명령을 직접 쳐 보는 실습장이 있습니다.",
     "ping": "https://cert.juganlab.com/robots.txt",
     "features": [
       {
         "title": "주차·일차 학습 계획",
         "desc": "자격증마다 시험 범위를 주차와 일차로 쪼개 두어, 오늘 읽을 분량이 정해져 있습니다."
+      },
+      {
+        "title": "브라우저 실습장",
+        "desc": "리눅스 셸·SQL·AWS CLI·kubectl 을 설치 없이 브라우저에서 실행하고, 과제마다 바로 채점합니다. 서버 장애를 직접 고쳐 보는 시나리오도 있습니다."
       },
       {
         "title": "핵심 정리 카드",
@@ -63,7 +68,27 @@
     ],
     "name_en": "CertNote",
     "summary_en": "A free study-note site for IT certifications, split into weekly and daily lessons. Every day has a key-point summary, a glossary and practice questions, and mock exams let you test yourself under exam conditions. The content is written in Korean.",
-    "category": "study"
+    "category": "study",
+    "icon": "/img/certnote/icon.webp",
+    "thumbnail": "/img/certnote/thumb.webp",
+    "screenshots": [
+      {
+        "src": "/img/certnote/home.webp",
+        "caption": "첫 화면: 서버 장애를 직접 고쳐 보는 브라우저 실습"
+      },
+      {
+        "src": "/img/certnote/track.webp",
+        "caption": "자격증 트랙: 주차·일차 학습 계획과 모의고사·실습 바로가기"
+      },
+      {
+        "src": "/img/certnote/day.webp",
+        "caption": "일차 학습: 오늘의 요점, 본문, 목차"
+      },
+      {
+        "src": "/img/certnote/lab.webp",
+        "caption": "설치 없이 브라우저에서 풀어 보는 SQL 실습 과제"
+      }
+    ]
   },
   {
     "id": "payment-tracker",
@@ -128,7 +153,31 @@
     ],
     "name_en": "Payment Tracker",
     "summary_en": "A Chrome extension that automatically records where each payment method is registered and how much goes out every month. It also gathers server and API costs (AWS, OpenAI and more) into one screen each morning. A Chrome Web Store listing is in preparation.",
-    "category": "finance"
+    "category": "finance",
+    "icon": "/img/payment-tracker/icon.webp",
+    "thumbnail": "/img/payment-tracker/thumb.webp",
+    "screenshots": [
+      {
+        "src": "/img/payment-tracker/home.webp",
+        "caption": "이번 달 예상 지출, 예산, 곧 나갈 돈을 한 화면에"
+      },
+      {
+        "src": "/img/payment-tracker/quick-add.webp",
+        "caption": "자주 쓰는 구독을 골라 담고 요금제·카드·결제일을 한 번에 저장"
+      },
+      {
+        "src": "/img/payment-tracker/cloud.webp",
+        "caption": "AWS·OpenAI 같은 서버·API 사용료를 모아 보기"
+      },
+      {
+        "src": "/img/payment-tracker/payments.webp",
+        "caption": "기간·카드별로 결제 내역과 합계 보기"
+      },
+      {
+        "src": "/img/payment-tracker/popup.webp",
+        "caption": "툴바 팝업에서 이번 달 예상과 곧 나갈 돈 확인"
+      }
+    ]
   },
   {
     "id": "menu-roulette",

@@ -126,7 +126,7 @@ const koItem = (s, entryCount, check) => {
 // 기본 순서는 최신순(since 내림차순, 날짜 없으면 뒤). 같으면 데이터 순서.
 const newestFirst = (services) => [...services].sort((a, b) => (b.since ?? '').localeCompare(a.since ?? ''));
 
-const HOME_COUNT = 6; // 홈에는 최신 작품 몇 개만. 전체는 /works
+const HOME_COUNT = 8; // 홈에는 최신 작품 몇 개만. 전체는 /works
 
 function renderMarket(services, entriesOf, checks, limit = Infinity) {
   const sorted = newestFirst(services).slice(0, limit);
