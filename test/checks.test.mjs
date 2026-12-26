@@ -36,6 +36,9 @@ test('manifest: 넓은 권한은 경고, unsafe-eval 은 실패', () => {
 test('소스 휴리스틱', () => {
   assert.deepEqual(scanSource('const a = 1;'), []);
   assert.ok(scanSource('eval(x)').includes('eval() 사용'));
+  assert.ok(scanSource('window.eval(x)').includes('eval() 사용'));
+  assert.deepEqual(scanSource("await page.$eval('.a', (n) => n.id)"), [], 'Playwright $eval 은 eval 이 아니다');
+  assert.deepEqual(scanSource('const retrieval = 1; myeval(x); obj.evaluate(y)'), []);
   assert.ok(scanSource('<script src="https://evil.example/a.js"></script>').length);
 });
 
