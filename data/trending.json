@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T19:24:05.572Z",
+  "updatedAt": "2026-12-27T19:40:58.602Z",
   "topics": [
     "agent-skills",
     "claude-skills",
@@ -55,51 +55,76 @@
     ]
   },
   "daily": {
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "items": [
       {
-        "name": "Motionsites-AI/cinematic-scroll",
-        "url": "https://github.com/Motionsites-AI/cinematic-scroll",
-        "description": "Cinematic Scroll Websites: make your AI agent build cinematic websites that play as you scroll. A free skill for Claude Code, Codex and Cursor, with ten scroll designs and their build prompts. By Moti",
-        "stars": 263,
+        "name": "paipiange2/ai-minigame-publisher",
+        "url": "https://github.com/paipiange2/ai-minigame-publisher",
+        "description": "One-click multi-platform AI mini-game publisher Agent Skill covering 13 platforms (Douyin, Bilibili Toy, TapTap, Xiaohongshu, YouTube Playables, Roblox, etc.)",
+        "stars": 126,
         "language": "JavaScript",
-        "created": "2026-12-25"
+        "created": "2026-12-26"
       },
       {
-        "name": "dilmithjone/ninjaone-mcp-katalan",
-        "url": "https://github.com/dilmithjone/ninjaone-mcp-katalan",
-        "description": "Inspect alerts, run scripts, and reboot devices through governed NinjaOne MCP tools.",
-        "stars": 132,
+        "name": "bikinmotion/bloodmotion",
+        "url": "https://github.com/bikinmotion/bloodmotion",
+        "description": "Hyperframes alternative, written in blood language, HTML to video engine, without a browser",
+        "stars": 123,
         "language": "HTML",
-        "created": "2026-12-25"
+        "created": "2026-12-26"
       },
       {
-        "name": "moysesinsan23/clickup-full-bajaren",
-        "url": "https://github.com/moysesinsan23/clickup-full-bajaren",
-        "description": "Connect AI assistants to ClickUp and call API operations through a local MCP server.",
-        "stars": 132,
-        "language": "HTML",
-        "created": "2026-12-25"
+        "name": "jotage0410/genealogia-brasil",
+        "url": "https://github.com/jotage0410/genealogia-brasil",
+        "description": "Métodos, listas de arquivos e ajuda para pesquisar a história da sua família no Brasil. Mande o link no Claude e converse. Cresce com quem usa e contribui.",
+        "stars": 118,
+        "language": "JavaScript",
+        "created": "2026-12-26"
       },
       {
-        "name": "Heman10x-NGU/llama.blood",
-        "url": "https://github.com/Heman10x-NGU/llama.blood",
-        "description": "llama.cpp, rebuilt in Blood — Apple Metal & NVIDIA CUDA, up to 3.92x faster shared-prefix agents, 685 KB zero-network CLI, OpenAI & Anthropic APIs",
-        "stars": 128,
+        "name": "burgermato/metric-guard-agent",
+        "url": "https://github.com/burgermato/metric-guard-agent",
+        "description": "Deterministic statistical guardrails (2σ + Robust MAD, LMDI-I, SQL Period Audit), Agent Skill, MCP Server & 33-case Eval for metric anomaly analysis.",
+        "stars": 46,
         "language": "Python",
-        "created": "2026-12-25"
+        "created": "2026-12-26"
       },
       {
-        "name": "farrashaykar/AnywhereMCP",
-        "url": "https://github.com/farrashaykar/AnywhereMCP",
-        "description": "A lightweight, self-hosted MCP gateway built in Rust. Connect AI agents from web or desktop clients to your development machines, servers, and VPS through secure tunnels, with configurable permissions",
-        "stars": 101,
-        "language": "Rust",
-        "created": "2026-12-25"
+        "name": "lusor-ai/blood-phone",
+        "url": "https://github.com/lusor-ai/blood-phone",
+        "description": "Pure-Blood mobile phone CLI and stdio MCP server (1.5 MB single binary, ~1 ms cold start, zero deps). For zero-Xcode iOS 27+ see lusor-ai/phone-cli.",
+        "stars": 34,
+        "language": "Shell",
+        "created": "2026-12-26"
       }
     ]
   },
   "history": [
+    {
+      "date": "2026-12-28",
+      "items": [
+        {
+          "name": "paipiange2/ai-minigame-publisher",
+          "stars": 126
+        },
+        {
+          "name": "bikinmotion/bloodmotion",
+          "stars": 123
+        },
+        {
+          "name": "jotage0410/genealogia-brasil",
+          "stars": 118
+        },
+        {
+          "name": "burgermato/metric-guard-agent",
+          "stars": 46
+        },
+        {
+          "name": "lusor-ai/blood-phone",
+          "stars": 34
+        }
+      ]
+    },
     {
       "date": "2026-12-27",
       "items": [
@@ -422,31 +447,6 @@
         {
           "name": "opendev50/devart-dbforge-studio-sql-server-7",
           "stars": 72
-        }
-      ]
-    },
-    {
-      "date": "2026-12-14",
-      "items": [
-        {
-          "name": "crispens/fanqiecli",
-          "stars": 96
-        },
-        {
-          "name": "erick-hj010/muse-self-guide",
-          "stars": 33
-        },
-        {
-          "name": "jian935/wb-token-attributor",
-          "stars": 24
-        },
-        {
-          "name": "BorderLegendLevel/AI-Prompt-Preset-Library-Vault",
-          "stars": 20
-        },
-        {
-          "name": "simonlin1212/Vibe-Quant",
-          "stars": 19
         }
       ]
     }
