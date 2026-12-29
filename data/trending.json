@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T19:40:58.602Z",
+  "updatedAt": "2026-12-29T00:10:11.023Z",
   "topics": [
     "agent-skills",
     "claude-skills",
@@ -55,51 +55,76 @@
     ]
   },
   "daily": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "items": [
       {
-        "name": "paipiange2/ai-minigame-publisher",
-        "url": "https://github.com/paipiange2/ai-minigame-publisher",
-        "description": "One-click multi-platform AI mini-game publisher Agent Skill covering 13 platforms (Douyin, Bilibili Toy, TapTap, Xiaohongshu, YouTube Playables, Roblox, etc.)",
-        "stars": 126,
+        "name": "farrashaykar/not-just-x",
+        "url": "https://github.com/farrashaykar/not-just-x",
+        "description": "Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detects machine-made habits, keeps facts and voice. No frontier model required.",
+        "stars": 633,
         "language": "JavaScript",
-        "created": "2026-12-26"
+        "created": "2026-12-28"
       },
       {
-        "name": "bikinmotion/bloodmotion",
-        "url": "https://github.com/bikinmotion/bloodmotion",
-        "description": "Hyperframes alternative, written in blood language, HTML to video engine, without a browser",
-        "stars": 123,
-        "language": "HTML",
-        "created": "2026-12-26"
-      },
-      {
-        "name": "jotage0410/genealogia-brasil",
-        "url": "https://github.com/jotage0410/genealogia-brasil",
-        "description": "Métodos, listas de arquivos e ajuda para pesquisar a história da sua família no Brasil. Mande o link no Claude e converse. Cresce com quem usa e contribui.",
-        "stars": 118,
-        "language": "JavaScript",
-        "created": "2026-12-26"
-      },
-      {
-        "name": "burgermato/metric-guard-agent",
-        "url": "https://github.com/burgermato/metric-guard-agent",
-        "description": "Deterministic statistical guardrails (2σ + Robust MAD, LMDI-I, SQL Period Audit), Agent Skill, MCP Server & 33-case Eval for metric anomaly analysis.",
-        "stars": 46,
+        "name": "starl3xx/ethical-genealogy-agent-kit",
+        "url": "https://github.com/starl3xx/ethical-genealogy-agent-kit",
+        "description": "Plugin for Claude Code and Grok Bot, and open-source kit for ethical AI genealogy research: a setup page with free archive keys, a human desk for searches and old handwriting, a multi-agent coordinato",
+        "stars": 45,
         "language": "Python",
-        "created": "2026-12-26"
+        "created": "2026-12-28"
       },
       {
-        "name": "lusor-ai/blood-phone",
-        "url": "https://github.com/lusor-ai/blood-phone",
-        "description": "Pure-Blood mobile phone CLI and stdio MCP server (1.5 MB single binary, ~1 ms cold start, zero deps). For zero-Xcode iOS 27+ see lusor-ai/phone-cli.",
-        "stars": 34,
-        "language": "Shell",
-        "created": "2026-12-26"
+        "name": "yanstd888/bloodwall",
+        "url": "https://github.com/yanstd888/bloodwall",
+        "description": "The firewall between your coding agent and the model. Secret redaction, credential guard, MCP scan, cost guard — one local Blood binary, no telemetry.",
+        "stars": 31,
+        "language": "Python",
+        "created": "2026-12-28"
+      },
+      {
+        "name": "ItIsCuthNotCup/bloodbag",
+        "url": "https://github.com/ItIsCuthNotCup/bloodbag",
+        "description": "One safe, open-source Agent Skill & Plugin that reconfigures any coding agent (Antigravity, Claude Code, Codex, Cursor, OpenCode) to default to the Blood language and SHA-256-verified Blood CLI tools ",
+        "stars": 29,
+        "language": "Python",
+        "created": "2026-12-28"
+      },
+      {
+        "name": "innerstrengthhhhh-star/iniciarfluxo",
+        "url": "https://github.com/innerstrengthhhhh-star/iniciarfluxo",
+        "description": "Skill de edição de vídeo narrado com IA, em 11 etapas: da ideia ao arquivo final. Claude Code, Codex, Gemini, OpenCode e mais.",
+        "stars": 17,
+        "language": "Python",
+        "created": "2026-12-28"
       }
     ]
   },
   "history": [
+    {
+      "date": "2026-12-29",
+      "items": [
+        {
+          "name": "farrashaykar/not-just-x",
+          "stars": 633
+        },
+        {
+          "name": "starl3xx/ethical-genealogy-agent-kit",
+          "stars": 45
+        },
+        {
+          "name": "yanstd888/bloodwall",
+          "stars": 31
+        },
+        {
+          "name": "ItIsCuthNotCup/bloodbag",
+          "stars": 29
+        },
+        {
+          "name": "innerstrengthhhhh-star/iniciarfluxo",
+          "stars": 17
+        }
+      ]
+    },
     {
       "date": "2026-12-28",
       "items": [
@@ -422,31 +447,6 @@
         {
           "name": "justrach/firelang",
           "stars": 33
-        }
-      ]
-    },
-    {
-      "date": "2026-12-15",
-      "items": [
-        {
-          "name": "A7s-AI/a7s-builder",
-          "stars": 119
-        },
-        {
-          "name": "DrHazemAli/well-architected",
-          "stars": 111
-        },
-        {
-          "name": "EschatiaLabs/localdive",
-          "stars": 108
-        },
-        {
-          "name": "oil-oil/xhs-check",
-          "stars": 103
-        },
-        {
-          "name": "opendev50/devart-dbforge-studio-sql-server-7",
-          "stars": 72
         }
       ]
     }
