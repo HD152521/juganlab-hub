@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T00:10:11.023Z",
+  "updatedAt": "2026-12-29T21:48:41.929Z",
   "topics": [
     "agent-skills",
     "claude-skills",
@@ -55,51 +55,76 @@
     ]
   },
   "daily": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "items": [
+      {
+        "name": "andrew-babo/gflow4ai",
+        "url": "https://github.com/andrew-babo/gflow4ai",
+        "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+        "stars": 2063,
+        "language": "TypeScript",
+        "created": "2026-12-29"
+      },
       {
         "name": "farrashaykar/not-just-x",
         "url": "https://github.com/farrashaykar/not-just-x",
         "description": "Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detects machine-made habits, keeps facts and voice. No frontier model required.",
-        "stars": 633,
+        "stars": 658,
         "language": "JavaScript",
         "created": "2026-12-28"
       },
       {
-        "name": "starl3xx/ethical-genealogy-agent-kit",
-        "url": "https://github.com/starl3xx/ethical-genealogy-agent-kit",
-        "description": "Plugin for Claude Code and Grok Bot, and open-source kit for ethical AI genealogy research: a setup page with free archive keys, a human desk for searches and old handwriting, a multi-agent coordinato",
-        "stars": 45,
-        "language": "Python",
+        "name": "HHAKOBIAN/claudus",
+        "url": "https://github.com/HHAKOBIAN/claudus",
+        "description": "A free, open-source code editor and GUI for Claude Code on Mac, Windows and Linux: see each step, check every change, run several agents at once",
+        "stars": 308,
+        "language": "TypeScript",
         "created": "2026-12-28"
       },
       {
-        "name": "yanstd888/bloodwall",
-        "url": "https://github.com/yanstd888/bloodwall",
-        "description": "The firewall between your coding agent and the model. Secret redaction, credential guard, MCP scan, cost guard — one local Blood binary, no telemetry.",
-        "stars": 31,
-        "language": "Python",
-        "created": "2026-12-28"
+        "name": "elsyegvirre/TokenPulse",
+        "url": "https://github.com/elsyegvirre/TokenPulse",
+        "description": "System tray kill-switch & real-time cost tracker for AI APIs and local agents. Stop runaway scripts from draining your wallet.",
+        "stars": 157,
+        "language": "",
+        "created": "2026-12-29"
       },
       {
-        "name": "ItIsCuthNotCup/bloodbag",
-        "url": "https://github.com/ItIsCuthNotCup/bloodbag",
-        "description": "One safe, open-source Agent Skill & Plugin that reconfigures any coding agent (Antigravity, Claude Code, Codex, Cursor, OpenCode) to default to the Blood language and SHA-256-verified Blood CLI tools ",
-        "stars": 29,
+        "name": "frankchu91/elemental-agent-skills",
+        "url": "https://github.com/frankchu91/elemental-agent-skills",
+        "description": "The 3 elemental agent skills: design-principles, project-goals, empirical-research — one closed loop for autonomous agents. Claude Code / Codex compatible.",
+        "stars": 93,
         "language": "Python",
-        "created": "2026-12-28"
-      },
-      {
-        "name": "innerstrengthhhhh-star/iniciarfluxo",
-        "url": "https://github.com/innerstrengthhhhh-star/iniciarfluxo",
-        "description": "Skill de edição de vídeo narrado com IA, em 11 etapas: da ideia ao arquivo final. Claude Code, Codex, Gemini, OpenCode e mais.",
-        "stars": 17,
-        "language": "Python",
-        "created": "2026-12-28"
+        "created": "2026-12-29"
       }
     ]
   },
   "history": [
+    {
+      "date": "2026-12-30",
+      "items": [
+        {
+          "name": "andrew-babo/gflow4ai",
+          "stars": 2063
+        },
+        {
+          "name": "farrashaykar/not-just-x",
+          "stars": 658
+        },
+        {
+          "name": "HHAKOBIAN/claudus",
+          "stars": 308
+        },
+        {
+          "name": "elsyegvirre/TokenPulse",
+          "stars": 157
+        },
+        {
+          "name": "frankchu91/elemental-agent-skills",
+          "stars": 93
+        }
+      ]
+    },
     {
       "date": "2026-12-29",
       "items": [
@@ -422,31 +447,6 @@
         {
           "name": "TianyuCodings/NanoSkydive",
           "stars": 114
-        }
-      ]
-    },
-    {
-      "date": "2026-12-16",
-      "items": [
-        {
-          "name": "EschatiaLabs/localdive",
-          "stars": 228
-        },
-        {
-          "name": "CharlieDreemur/Anyone3D",
-          "stars": 144
-        },
-        {
-          "name": "TianyuCodings/NanoSkydive",
-          "stars": 105
-        },
-        {
-          "name": "TalonSummonerCarve/cursor-ai-agent-skills",
-          "stars": 35
-        },
-        {
-          "name": "justrach/firelang",
-          "stars": 33
         }
       ]
     }
